@@ -16,11 +16,13 @@ Sito statico, senza dipendenze esterne. Ogni cartella con un `numero.json` è un
 
 ## Cronache delle giornate
 
-Stanno in `cronache/cronache.json`, una voce per giornata, e finiscono in `cronache/06/`, `cronache/07/`… Una vignetta dedicata va in `cronache/vignette/NN.jpg`, altrimenti si usa quella dello speciale indicata nel JSON.
+- `cronache/testi/NN.txt`, il testo della giornata: `=== SQUADRA 2-1 SQUADRA` apre una partita, `## TITOLO` una rubrica. Tabelle, elenchi, barre e quadratini vengono impaginati da soli.
+- `cronache/cronache.json`, titolo, risultati ufficiali e fantapunti. Se il testo riporta un risultato diverso, `redazione.py` avvisa.
+- `cronache/vignette/NN.jpg`, la vignetta.
 
 ## Correzioni
 
-Per correggere un testo modifica `contenuti.json` (o `cronache.json`) e rilancia `redazione.py`. I file `index.html` sono generati e le modifiche fatte a mano si perdono.
+Per correggere un testo modifica `contenuti.json` (o `cronache/testi/NN.txt`) e rilancia `redazione.py`. I file `index.html` sono generati e le modifiche fatte a mano si perdono.
 
 Le pagine chiedono ai motori di ricerca di non indicizzarle (`noindex`).
 
