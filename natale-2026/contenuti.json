@@ -1,0 +1,1164 @@
+[
+  {
+    "pagina": 1,
+    "sezione": "La prima pagina",
+    "titolo": "Natale a +7",
+    "sottotitolo": "Dalla 6ª alla 16ª, undici partite a testa. Mattia parte con tre vittorie e arriva imbattuto al panettone. Dietro di lui ci sono tre uomini per una sedia.",
+    "articolo": [
+      "Dopo cinque incontri il Real aveva un punto su Troncia. A Natale ne ha sette su Giuseppe, Danone e Biagio. Filippo, che alla tredicesima si giocava il sorpasso, adesso è quinto. Intanto Sarais e Davide Podda hanno vinto il loro campionato preferito. Quello dei fantapunti.",
+      "Riky e Fede firmano il 5-4 dell’anno. Riccardo sogna due triplette. In casa Michele, dopo cinque partite senza vittorie, Filippo Spiga trova un modo per prendersi la società. Basta far fuori politicamente Fabio Podda.",
+      "Dieci pagine per dieci squadre, con tutti i risultati dall’esordio. Poi le beghe, la piazza, il ritorno di Andrea e il cenone. Dodici giorni di pace. Salvo messaggi nel gruppo."
+    ],
+    "dati": [
+      "02–11   /   Le dieci squadre",
+      "12   /   Real contro Quavo",
+      "13   /   La poltrona di Fabio",
+      "14   /   Il sogno di Riccardo",
+      "15   /   Andrea risponde",
+      "16   /   Il cenone"
+    ],
+    "chiusura": "25 punti per il Real. Tre a quota 18. E una sola poltrona all’FC Michele.",
+    "illustrazione": "vignette/01.jpg",
+    "pagina_jpg": "pagine/01.jpg"
+  },
+  {
+    "pagina": 2,
+    "sezione": "Real Qaeda    /    Mattia Schirru",
+    "titolo": "Il presepe col modificatore",
+    "sottotitolo": "Mattia vince le prime tre, pareggia le tre successive e riparte. Dopo undici partite manca ancora qualcuno che gli rovini la domenica.",
+    "articolo": [
+      "Tre gol a Biagio, tre a Danone, tre a Riccardo. All’inizio Mattia sembrava quello che all’asta dice «quest’anno ho fatto una squadra di merda» e poi già a ottobre ti chiede se hai pagato la quota.",
+      "Con Michele, Sanna e Cannas arrivano tre pareggi di fila. Carnesecchi mette insieme un 4 e un 2,5 nelle prime due. Gli inseguitori sentono odore di sangue. Il Real risponde battendo Quavo, Giuseppe e Troncia. Bobcek ne fa 18 contro uno e 12 entrando dalla panchina contro l’altro.",
+      "Biagio riesce a fermarlo, Danone arriva a mezzo voto dal pari. A Natale sono 25 punti su 33, zero sconfitte e sette lunghezze di margine. Nel presepe di Mattia c’è un pastore in più. Vale un punto di modificatore e guarda verso casa di Danone."
+    ],
+    "dati": {
+      "Punti": "25",
+      "Vinte • Pari • Perse": "7  ·  4  ·  0",
+      "Gol fatti • Subiti": "26  ·  16",
+      "Fantapunti": "831,5",
+      "Prossima sfida": "RS933",
+      "Cammino dalla 6ª alla 16ª": "6ª Baloo Team 3–1 / 7ª Scrotone 3–2 / 8ª RS933 3–1 / 9ª F.C. Michele 2–2 / 10ª ASKallonisi 1–1 / 11ª Orlandinhos Cowboys 2–2 / 12ª Quavo Verona Reloaded 3–2 / 13ª Red Devils 4–2 / 14ª Messi Male 2–1 / 15ª Baloo Team 1–1 / 16ª Scrotone 2–1"
+    },
+    "chiusura": "Bobcek in panchina, con un fiocco.",
+    "illustrazione": "vignette/02.jpg",
+    "pagina_jpg": "pagine/02.jpg",
+    "posizione": 1,
+    "gestione": "Mattia Schirru",
+    "partite": [
+      {
+        "giornata": 6,
+        "avversario": "Baloo Team",
+        "gol_fatti": 3,
+        "gol_subiti": 1,
+        "esito": "V"
+      },
+      {
+        "giornata": 7,
+        "avversario": "Scrotone",
+        "gol_fatti": 3,
+        "gol_subiti": 2,
+        "esito": "V"
+      },
+      {
+        "giornata": 8,
+        "avversario": "RS933",
+        "gol_fatti": 3,
+        "gol_subiti": 1,
+        "esito": "V"
+      },
+      {
+        "giornata": 9,
+        "avversario": "F.C. Michele",
+        "gol_fatti": 2,
+        "gol_subiti": 2,
+        "esito": "P"
+      },
+      {
+        "giornata": 10,
+        "avversario": "ASKallonisi",
+        "gol_fatti": 1,
+        "gol_subiti": 1,
+        "esito": "P"
+      },
+      {
+        "giornata": 11,
+        "avversario": "Orlandinhos Cowboys",
+        "gol_fatti": 2,
+        "gol_subiti": 2,
+        "esito": "P"
+      },
+      {
+        "giornata": 12,
+        "avversario": "Quavo Verona Reloaded",
+        "gol_fatti": 3,
+        "gol_subiti": 2,
+        "esito": "V"
+      },
+      {
+        "giornata": 13,
+        "avversario": "Red Devils",
+        "gol_fatti": 4,
+        "gol_subiti": 2,
+        "esito": "V"
+      },
+      {
+        "giornata": 14,
+        "avversario": "Messi Male",
+        "gol_fatti": 2,
+        "gol_subiti": 1,
+        "esito": "V"
+      },
+      {
+        "giornata": 15,
+        "avversario": "Baloo Team",
+        "gol_fatti": 1,
+        "gol_subiti": 1,
+        "esito": "P"
+      },
+      {
+        "giornata": 16,
+        "avversario": "Scrotone",
+        "gol_fatti": 2,
+        "gol_subiti": 1,
+        "esito": "V"
+      }
+    ]
+  },
+  {
+    "pagina": 3,
+    "sezione": "Red Devils    /    Giuseppe Vacca",
+    "titolo": "Il secondo sale in seggiovia",
+    "sottotitolo": "Giuseppe parte battendo i Cowboys, scivola due volte e passa l’autunno a risalire. All’arrivo trova due persone sedute sul suo posto.",
+    "articolo": [
+      "Dopo il 2-1 su Cannas arrivano i quattro gol di Quavo e l’1-0 di Troncia. Due sconfitte con metodi diversissimi. La prima per manifesta superiorità dell’avversario, la seconda perché con 63,5 non si può pretendere che l’altro faccia pure autogol.",
+      "A rimettere in moto Giuseppe ci pensano Noslin e Nico Paz nel 4-2 a Sanna. Poi pareggia con Biagio, batte Danone e ne fa tre a Riccardo. In quattro partite raccoglie dieci punti. Il viaggio verso la vetta si interrompe davanti alla tripletta di Bobcek.",
+      "Da lì Giuseppe fa cinque punti segnando appena quattro gol in tre gare. Gli bastano per salire secondo a quota 18. Sulla seggiovia ci sono anche Danone e Biagio. Nessuno dei tre vuole alzare la sbarra per far salire Troncia."
+    ],
+    "dati": {
+      "Punti": "18",
+      "Vinte • Pari • Perse": "5  ·  3  ·  3",
+      "Gol fatti • Subiti": "21  ·  19",
+      "Fantapunti": "812",
+      "Prossima sfida": "Messi Male",
+      "Cammino dalla 6ª alla 16ª": "6ª Orlandinhos Cowboys 2–1 / 7ª Quavo Verona Reloaded 2–4 / 8ª Messi Male 0–1 / 9ª ASKallonisi 4–2 / 10ª Baloo Team 2–2 / 11ª Scrotone 2–1 / 12ª RS933 3–1 / 13ª Real Qaeda 2–4 / 14ª F.C. Michele 1–1 / 15ª Orlandinhos Cowboys 1–0 / 16ª Quavo Verona Reloaded 2–2"
+    },
+    "chiusura": "Un posto a sedere per tre.",
+    "illustrazione": "vignette/03.jpg",
+    "pagina_jpg": "pagine/03.jpg",
+    "posizione": 2,
+    "gestione": "Giuseppe Vacca",
+    "partite": [
+      {
+        "giornata": 6,
+        "avversario": "Orlandinhos Cowboys",
+        "gol_fatti": 2,
+        "gol_subiti": 1,
+        "esito": "V"
+      },
+      {
+        "giornata": 7,
+        "avversario": "Quavo Verona Reloaded",
+        "gol_fatti": 2,
+        "gol_subiti": 4,
+        "esito": "S"
+      },
+      {
+        "giornata": 8,
+        "avversario": "Messi Male",
+        "gol_fatti": 0,
+        "gol_subiti": 1,
+        "esito": "S"
+      },
+      {
+        "giornata": 9,
+        "avversario": "ASKallonisi",
+        "gol_fatti": 4,
+        "gol_subiti": 2,
+        "esito": "V"
+      },
+      {
+        "giornata": 10,
+        "avversario": "Baloo Team",
+        "gol_fatti": 2,
+        "gol_subiti": 2,
+        "esito": "P"
+      },
+      {
+        "giornata": 11,
+        "avversario": "Scrotone",
+        "gol_fatti": 2,
+        "gol_subiti": 1,
+        "esito": "V"
+      },
+      {
+        "giornata": 12,
+        "avversario": "RS933",
+        "gol_fatti": 3,
+        "gol_subiti": 1,
+        "esito": "V"
+      },
+      {
+        "giornata": 13,
+        "avversario": "Real Qaeda",
+        "gol_fatti": 2,
+        "gol_subiti": 4,
+        "esito": "S"
+      },
+      {
+        "giornata": 14,
+        "avversario": "F.C. Michele",
+        "gol_fatti": 1,
+        "gol_subiti": 1,
+        "esito": "P"
+      },
+      {
+        "giornata": 15,
+        "avversario": "Orlandinhos Cowboys",
+        "gol_fatti": 1,
+        "gol_subiti": 0,
+        "esito": "V"
+      },
+      {
+        "giornata": 16,
+        "avversario": "Quavo Verona Reloaded",
+        "gol_fatti": 2,
+        "gol_subiti": 2,
+        "esito": "P"
+      }
+    ]
+  },
+  {
+    "pagina": 4,
+    "sezione": "Scrotone    /    Danone",
+    "titolo": "Danone salta la X",
+    "sottotitolo": "Per otto settimane basta sapere come è finita la domenica prima. Scrotone fa esattamente il contrario. Poi scopre il piacere di vincerne due.",
+    "articolo": [
+      "Vince con Michele, perde col Real. Vince con Fede, perde con Quavo. Vince con Troncia, perde con Giuseppe. Vince con Biagio, perde con Riccardo. Per pronosticare Scrotone sarebbe bastato un interruttore.",
+      "Il bello è come ci arriva. Sarais e Davide Podda gliene fanno cinque in una botta sola. La domenica dopo Danone batte la seconda della classe. Contro Biagio, Malen prende 21,5. Contro Sanna lo stesso Malen prende 2. Danone vince entrambe.",
+      "L’1-0 a Sanna e il 4-0 a Michele finalmente rompono l’alternanza. Si presenta da Mattia con 85 fantapunti freschi e la possibilità di portarsi a meno uno. Si ferma a 71,5. Dopo undici turni ha provato tutto. Gli manca ancora la X, e proprio stavolta gli avrebbe fatto comodo."
+    ],
+    "dati": {
+      "Punti": "18",
+      "Vinte • Pari • Perse": "6  ·  0  ·  5",
+      "Gol fatti • Subiti": "22  ·  19",
+      "Fantapunti": "820,5",
+      "Prossima sfida": "Orlandinhos Cowboys",
+      "Cammino dalla 6ª alla 16ª": "6ª F.C. Michele 2–0 / 7ª Real Qaeda 2–3 / 8ª Orlandinhos Cowboys 3–1 / 9ª Quavo Verona Reloaded 1–5 / 10ª Messi Male 2–1 / 11ª Red Devils 1–2 / 12ª Baloo Team 3–2 / 13ª RS933 2–3 / 14ª ASKallonisi 1–0 / 15ª F.C. Michele 4–0 / 16ª Real Qaeda 1–2"
+    },
+    "chiusura": "Una bilancia sensibile al mezzo voto.",
+    "illustrazione": "vignette/04.jpg",
+    "pagina_jpg": "pagine/04.jpg",
+    "posizione": 3,
+    "gestione": "Danone",
+    "partite": [
+      {
+        "giornata": 6,
+        "avversario": "F.C. Michele",
+        "gol_fatti": 2,
+        "gol_subiti": 0,
+        "esito": "V"
+      },
+      {
+        "giornata": 7,
+        "avversario": "Real Qaeda",
+        "gol_fatti": 2,
+        "gol_subiti": 3,
+        "esito": "S"
+      },
+      {
+        "giornata": 8,
+        "avversario": "Orlandinhos Cowboys",
+        "gol_fatti": 3,
+        "gol_subiti": 1,
+        "esito": "V"
+      },
+      {
+        "giornata": 9,
+        "avversario": "Quavo Verona Reloaded",
+        "gol_fatti": 1,
+        "gol_subiti": 5,
+        "esito": "S"
+      },
+      {
+        "giornata": 10,
+        "avversario": "Messi Male",
+        "gol_fatti": 2,
+        "gol_subiti": 1,
+        "esito": "V"
+      },
+      {
+        "giornata": 11,
+        "avversario": "Red Devils",
+        "gol_fatti": 1,
+        "gol_subiti": 2,
+        "esito": "S"
+      },
+      {
+        "giornata": 12,
+        "avversario": "Baloo Team",
+        "gol_fatti": 3,
+        "gol_subiti": 2,
+        "esito": "V"
+      },
+      {
+        "giornata": 13,
+        "avversario": "RS933",
+        "gol_fatti": 2,
+        "gol_subiti": 3,
+        "esito": "S"
+      },
+      {
+        "giornata": 14,
+        "avversario": "ASKallonisi",
+        "gol_fatti": 1,
+        "gol_subiti": 0,
+        "esito": "V"
+      },
+      {
+        "giornata": 15,
+        "avversario": "F.C. Michele",
+        "gol_fatti": 4,
+        "gol_subiti": 0,
+        "esito": "V"
+      },
+      {
+        "giornata": 16,
+        "avversario": "Real Qaeda",
+        "gol_fatti": 1,
+        "gol_subiti": 2,
+        "esito": "S"
+      }
+    ]
+  },
+  {
+    "pagina": 5,
+    "sezione": "Baloo Team    /    Biagio Deiana",
+    "titolo": "L’orso impara a dosarsi",
+    "sottotitolo": "Biagio ha provato a vincere con 87, con 77 e con 72. Per capire quale sia il punteggio giusto bisogna prima sapere dove si siede Cannas.",
+    "articolo": [
+      "Biagio parte prendendone tre dal Real. Poi batte i Cowboys e ne rifila quattro a Quavo con 87 fantapunti. Sembra aver capito il gioco. Alla nona Falcone capitano prende 1,5, Bijlow in panchina 6,5 e Troncia si porta via il pranzo completo.",
+      "Dopo il pari con Giuseppe comincia l’esperimento. Con 77,5 pareggia contro Sanna. Con 77 perde contro Danone. Con 72 batte Michele. Abbassare ancora il punteggio sarebbe una stronzata. Biagio, per scrupolo, prova anche quella.",
+      "Prima però batte Riccardo con 78. Poi con 66,5 ferma la capolista. Infine trova Cannas a 77, sa benissimo cosa si prova e gliene fa quattro. Dieci punti negli ultimi quattro turni. Al pranzo di Natale, l’orso si siede con i grandi."
+    ],
+    "dati": {
+      "Punti": "18",
+      "Vinte • Pari • Perse": "5  ·  3  ·  3",
+      "Gol fatti • Subiti": "23  ·  22",
+      "Fantapunti": "819",
+      "Prossima sfida": "Quavo Verona Reloaded",
+      "Cammino dalla 6ª alla 16ª": "6ª Real Qaeda 1–3 / 7ª Orlandinhos Cowboys 2–1 / 8ª Quavo Verona Reloaded 4–2 / 9ª Messi Male 0–3 / 10ª Red Devils 2–2 / 11ª ASKallonisi 2–2 / 12ª Scrotone 2–3 / 13ª F.C. Michele 2–1 / 14ª RS933 3–2 / 15ª Real Qaeda 1–1 / 16ª Orlandinhos Cowboys 4–2"
+    },
+    "chiusura": "Quattro piatti e un solo conto.",
+    "illustrazione": "vignette/05.jpg",
+    "pagina_jpg": "pagine/05.jpg",
+    "posizione": 4,
+    "gestione": "Biagio Deiana",
+    "partite": [
+      {
+        "giornata": 6,
+        "avversario": "Real Qaeda",
+        "gol_fatti": 1,
+        "gol_subiti": 3,
+        "esito": "S"
+      },
+      {
+        "giornata": 7,
+        "avversario": "Orlandinhos Cowboys",
+        "gol_fatti": 2,
+        "gol_subiti": 1,
+        "esito": "V"
+      },
+      {
+        "giornata": 8,
+        "avversario": "Quavo Verona Reloaded",
+        "gol_fatti": 4,
+        "gol_subiti": 2,
+        "esito": "V"
+      },
+      {
+        "giornata": 9,
+        "avversario": "Messi Male",
+        "gol_fatti": 0,
+        "gol_subiti": 3,
+        "esito": "S"
+      },
+      {
+        "giornata": 10,
+        "avversario": "Red Devils",
+        "gol_fatti": 2,
+        "gol_subiti": 2,
+        "esito": "P"
+      },
+      {
+        "giornata": 11,
+        "avversario": "ASKallonisi",
+        "gol_fatti": 2,
+        "gol_subiti": 2,
+        "esito": "P"
+      },
+      {
+        "giornata": 12,
+        "avversario": "Scrotone",
+        "gol_fatti": 2,
+        "gol_subiti": 3,
+        "esito": "S"
+      },
+      {
+        "giornata": 13,
+        "avversario": "F.C. Michele",
+        "gol_fatti": 2,
+        "gol_subiti": 1,
+        "esito": "V"
+      },
+      {
+        "giornata": 14,
+        "avversario": "RS933",
+        "gol_fatti": 3,
+        "gol_subiti": 2,
+        "esito": "V"
+      },
+      {
+        "giornata": 15,
+        "avversario": "Real Qaeda",
+        "gol_fatti": 1,
+        "gol_subiti": 1,
+        "esito": "P"
+      },
+      {
+        "giornata": 16,
+        "avversario": "Orlandinhos Cowboys",
+        "gol_fatti": 4,
+        "gol_subiti": 2,
+        "esito": "V"
+      }
+    ]
+  },
+  {
+    "pagina": 6,
+    "sezione": "Messi Male    /    Filippo Troncia",
+    "titolo": "Il posto era prenotato",
+    "sottotitolo": "Dal secondo posto alla quinta sedia con un punto solo in tre giornate. Il bello è che per tornare sul podio basta allungare la mano.",
+    "articolo": [
+      "Troncia comincia togliendo subito tre punti a Quavo. Dopo il pari con Sanna gli basta un gol contro Giuseppe, poi ne rifila tre a Biagio. Dieci punti in quattro partite. Sarais ha già aperto la calcolatrice per capire dove sia la fregatura.",
+      "Danone lo ferma, ma Filippo con 68,5 batte Riccardo. Perde con Michele e riparte con un comodo 2-0 sui Cowboys. Alla tredicesima è a due punti da Mattia. Lo affronta per il sorpasso e alla fine si ritrova a cinque.",
+      "Quavo gli restituisce la sconfitta dell’esordio e Sanna gli concede un altro pari. Adesso è quinto, con la miglior difesa della lega e il nono totale di fantapunti. Il posto a tavola è ancora caldo. Ci si è seduto Giuseppe, guarda caso il prossimo avversario."
+    ],
+    "dati": {
+      "Punti": "17",
+      "Vinte • Pari • Perse": "5  ·  2  ·  4",
+      "Gol fatti • Subiti": "16  ·  13",
+      "Fantapunti": "780",
+      "Prossima sfida": "Red Devils",
+      "Cammino dalla 6ª alla 16ª": "6ª Quavo Verona Reloaded 2–1 / 7ª ASKallonisi 1–1 / 8ª Red Devils 1–0 / 9ª Baloo Team 3–0 / 10ª Scrotone 1–2 / 11ª RS933 1–0 / 12ª F.C. Michele 2–3 / 13ª Orlandinhos Cowboys 2–0 / 14ª Real Qaeda 1–2 / 15ª Quavo Verona Reloaded 1–3 / 16ª ASKallonisi 1–1"
+    },
+    "chiusura": "Il permesso di aprire i regali prima.",
+    "illustrazione": "vignette/06.jpg",
+    "pagina_jpg": "pagine/06.jpg",
+    "posizione": 5,
+    "gestione": "Filippo Troncia",
+    "partite": [
+      {
+        "giornata": 6,
+        "avversario": "Quavo Verona Reloaded",
+        "gol_fatti": 2,
+        "gol_subiti": 1,
+        "esito": "V"
+      },
+      {
+        "giornata": 7,
+        "avversario": "ASKallonisi",
+        "gol_fatti": 1,
+        "gol_subiti": 1,
+        "esito": "P"
+      },
+      {
+        "giornata": 8,
+        "avversario": "Red Devils",
+        "gol_fatti": 1,
+        "gol_subiti": 0,
+        "esito": "V"
+      },
+      {
+        "giornata": 9,
+        "avversario": "Baloo Team",
+        "gol_fatti": 3,
+        "gol_subiti": 0,
+        "esito": "V"
+      },
+      {
+        "giornata": 10,
+        "avversario": "Scrotone",
+        "gol_fatti": 1,
+        "gol_subiti": 2,
+        "esito": "S"
+      },
+      {
+        "giornata": 11,
+        "avversario": "RS933",
+        "gol_fatti": 1,
+        "gol_subiti": 0,
+        "esito": "V"
+      },
+      {
+        "giornata": 12,
+        "avversario": "F.C. Michele",
+        "gol_fatti": 2,
+        "gol_subiti": 3,
+        "esito": "S"
+      },
+      {
+        "giornata": 13,
+        "avversario": "Orlandinhos Cowboys",
+        "gol_fatti": 2,
+        "gol_subiti": 0,
+        "esito": "V"
+      },
+      {
+        "giornata": 14,
+        "avversario": "Real Qaeda",
+        "gol_fatti": 1,
+        "gol_subiti": 2,
+        "esito": "S"
+      },
+      {
+        "giornata": 15,
+        "avversario": "Quavo Verona Reloaded",
+        "gol_fatti": 1,
+        "gol_subiti": 3,
+        "esito": "S"
+      },
+      {
+        "giornata": 16,
+        "avversario": "ASKallonisi",
+        "gol_fatti": 1,
+        "gol_subiti": 1,
+        "esito": "P"
+      }
+    ]
+  },
+  {
+    "pagina": 7,
+    "sezione": "Quavo Verona Reloaded    /    Sarais e Davide Podda",
+    "titolo": "Lo scontrino più lungo",
+    "sottotitolo": "Sarais e Davide Podda hanno segnato quanto la capolista. Per ritrovarli negli scontri diretti bisogna scendere di cinque righe.",
+    "articolo": [
+      "Esordio amaro con Troncia, poi quattro gol a Giuseppe, quattro presi da Biagio e cinque rifilati a Danone. A quota 93 Sarais e Davide hanno la prova di aver comprato una macchina da gol. Nessuno dei due ha conservato la garanzia.",
+      "Seguono tre sconfitte di fila. Riccardo, Michele e infine Mattia. Alla dodicesima sono primi per fantapunti e ultimi in campionato. È qui che Sarais puntualizza quale classifica stiano guardando. Davide può capirlo. Tutti gli altri hanno già fatto lo screenshot.",
+      "Battono Sanna 4-3, ne prendono quattro da Cannas e si vendicano su Troncia. Con Giuseppe arriva persino il primo pari. A Natale fanno 851 e sono sesti. Due presidenti, due classifiche. Ognuno può tenere aperta la sua, purché a Davide tocchi ogni tanto quella bella."
+    ],
+    "dati": {
+      "Punti": "13",
+      "Vinte • Pari • Perse": "4  ·  1  ·  6",
+      "Gol fatti • Subiti": "26  ·  27",
+      "Fantapunti": "851",
+      "Prossima sfida": "Baloo Team",
+      "Cammino dalla 6ª alla 16ª": "6ª Messi Male 1–2 / 7ª Red Devils 4–2 / 8ª Baloo Team 2–4 / 9ª Scrotone 5–1 / 10ª RS933 2–3 / 11ª F.C. Michele 1–2 / 12ª Real Qaeda 2–3 / 13ª ASKallonisi 4–3 / 14ª Orlandinhos Cowboys 0–4 / 15ª Messi Male 3–1 / 16ª Red Devils 2–2"
+    },
+    "chiusura": "Due abbonamenti a Excel. Uno a testa.",
+    "illustrazione": "vignette/07.jpg",
+    "pagina_jpg": "pagine/07.jpg",
+    "posizione": 6,
+    "gestione": "Sarais e Davide Podda",
+    "partite": [
+      {
+        "giornata": 6,
+        "avversario": "Messi Male",
+        "gol_fatti": 1,
+        "gol_subiti": 2,
+        "esito": "S"
+      },
+      {
+        "giornata": 7,
+        "avversario": "Red Devils",
+        "gol_fatti": 4,
+        "gol_subiti": 2,
+        "esito": "V"
+      },
+      {
+        "giornata": 8,
+        "avversario": "Baloo Team",
+        "gol_fatti": 2,
+        "gol_subiti": 4,
+        "esito": "S"
+      },
+      {
+        "giornata": 9,
+        "avversario": "Scrotone",
+        "gol_fatti": 5,
+        "gol_subiti": 1,
+        "esito": "V"
+      },
+      {
+        "giornata": 10,
+        "avversario": "RS933",
+        "gol_fatti": 2,
+        "gol_subiti": 3,
+        "esito": "S"
+      },
+      {
+        "giornata": 11,
+        "avversario": "F.C. Michele",
+        "gol_fatti": 1,
+        "gol_subiti": 2,
+        "esito": "S"
+      },
+      {
+        "giornata": 12,
+        "avversario": "Real Qaeda",
+        "gol_fatti": 2,
+        "gol_subiti": 3,
+        "esito": "S"
+      },
+      {
+        "giornata": 13,
+        "avversario": "ASKallonisi",
+        "gol_fatti": 4,
+        "gol_subiti": 3,
+        "esito": "V"
+      },
+      {
+        "giornata": 14,
+        "avversario": "Orlandinhos Cowboys",
+        "gol_fatti": 0,
+        "gol_subiti": 4,
+        "esito": "S"
+      },
+      {
+        "giornata": 15,
+        "avversario": "Messi Male",
+        "gol_fatti": 3,
+        "gol_subiti": 1,
+        "esito": "V"
+      },
+      {
+        "giornata": 16,
+        "avversario": "Red Devils",
+        "gol_fatti": 2,
+        "gol_subiti": 2,
+        "esito": "P"
+      }
+    ]
+  },
+  {
+    "pagina": 8,
+    "sezione": "RS933    /    Riccardo Schirru",
+    "titolo": "Riccardo sogna in grande",
+    "sottotitolo": "Quattro vittorie, sette sconfitte e neanche un pareggio. La squadra più prolifica di Schirru resta quella che gioca dopo mezzanotte.",
+    "articolo": [
+      "Parte con 59 fantapunti e perde 1-0 con Sanna. Poi rifila un 4-0 a Michele. Se la stagione di Riccardo fosse finita lì, avrebbe potuto raccontare ai nipoti di aver sistemato l’attacco in appena sette giorni.",
+      "Il Real e i Cowboys lo riportano coi piedi per terra. Ma è proprio Riccardo a fermare Quavo dopo il 5-1 su Danone. Vince 3-2 con 83,5. La settimana seguente fa 65,5 contro Troncia e scopre quanto è lungo il mezzo punto che manca per segnare.",
+      "Batte Danone e si prende la rivincita su Sanna. Con Biagio perde facendo 73,5, con Michele perde dopo aver sognato sei gol. A Natale ha 12 punti, gli stessi di Filippo e Fabio. Il bello di sognare Lautaro e Raimondo è che almeno lì decide lui quando finisce il posticipo."
+    ],
+    "dati": {
+      "Punti": "12",
+      "Vinte • Pari • Perse": "4  ·  0  ·  7",
+      "Gol fatti • Subiti": "18  ·  19",
+      "Fantapunti": "795",
+      "Prossima sfida": "Real Qaeda",
+      "Cammino dalla 6ª alla 16ª": "6ª ASKallonisi 0–1 / 7ª F.C. Michele 4–0 / 8ª Real Qaeda 1–3 / 9ª Orlandinhos Cowboys 1–2 / 10ª Quavo Verona Reloaded 3–2 / 11ª Messi Male 0–1 / 12ª Red Devils 1–3 / 13ª Scrotone 3–2 / 14ª Baloo Team 2–3 / 15ª ASKallonisi 2–0 / 16ª F.C. Michele 1–2"
+    },
+    "chiusura": "Una sveglia con il recupero.",
+    "illustrazione": "vignette/08.jpg",
+    "pagina_jpg": "pagine/08.jpg",
+    "posizione": 7,
+    "gestione": "Riccardo Schirru",
+    "partite": [
+      {
+        "giornata": 6,
+        "avversario": "ASKallonisi",
+        "gol_fatti": 0,
+        "gol_subiti": 1,
+        "esito": "S"
+      },
+      {
+        "giornata": 7,
+        "avversario": "F.C. Michele",
+        "gol_fatti": 4,
+        "gol_subiti": 0,
+        "esito": "V"
+      },
+      {
+        "giornata": 8,
+        "avversario": "Real Qaeda",
+        "gol_fatti": 1,
+        "gol_subiti": 3,
+        "esito": "S"
+      },
+      {
+        "giornata": 9,
+        "avversario": "Orlandinhos Cowboys",
+        "gol_fatti": 1,
+        "gol_subiti": 2,
+        "esito": "S"
+      },
+      {
+        "giornata": 10,
+        "avversario": "Quavo Verona Reloaded",
+        "gol_fatti": 3,
+        "gol_subiti": 2,
+        "esito": "V"
+      },
+      {
+        "giornata": 11,
+        "avversario": "Messi Male",
+        "gol_fatti": 0,
+        "gol_subiti": 1,
+        "esito": "S"
+      },
+      {
+        "giornata": 12,
+        "avversario": "Red Devils",
+        "gol_fatti": 1,
+        "gol_subiti": 3,
+        "esito": "S"
+      },
+      {
+        "giornata": 13,
+        "avversario": "Scrotone",
+        "gol_fatti": 3,
+        "gol_subiti": 2,
+        "esito": "V"
+      },
+      {
+        "giornata": 14,
+        "avversario": "Baloo Team",
+        "gol_fatti": 2,
+        "gol_subiti": 3,
+        "esito": "S"
+      },
+      {
+        "giornata": 15,
+        "avversario": "ASKallonisi",
+        "gol_fatti": 2,
+        "gol_subiti": 0,
+        "esito": "V"
+      },
+      {
+        "giornata": 16,
+        "avversario": "F.C. Michele",
+        "gol_fatti": 1,
+        "gol_subiti": 2,
+        "esito": "S"
+      }
+    ]
+  },
+  {
+    "pagina": 9,
+    "sezione": "F.C. Michele    /    Filippo Spiga e Fabio Podda",
+    "titolo": "Una poltrona per due",
+    "sottotitolo": "Cinque partite per racimolare due punti. Poi Filippo Spiga e Fabio Podda cominciano a fare vittime, prima sul campo e infine nel consiglio di amministrazione.",
+    "articolo": [
+      "Lo Scrotone gliene fa due, Riccardo quattro. Lo 0-0 nel conto dei gol segnati si sblocca contro Sanna. Poi il 2-2 con Mattia e la sconfitta con i Cowboys. Cinque giornate, due punti e una proprietà che potrebbe già distribuirli in parti uguali.",
+      "La prima vittoria arriva contro la squadra con più fantapunti della lega. Poi Esposito ne mette tre e salta pure Troncia. In due domeniche la presidenza Spiga-Podda passa da due punti a otto. Il progetto sembra avere un futuro.",
+      "Biagio e Danone lo rimettono in discussione. In mezzo, un pari con Giuseppe malgrado due fantavoti da 2. La rivincita su Riccardo vale l’ottavo posto. Finalmente c’è un buon motivo per convocare i tifosi. Filippo li manda sotto casa di Fabio."
+    ],
+    "dati": {
+      "Punti": "12",
+      "Vinte • Pari • Perse": "3  ·  3  ·  5",
+      "Gol fatti • Subiti": "13  ·  22",
+      "Fantapunti": "773,5",
+      "Prossima sfida": "ASKallonisi",
+      "Cammino dalla 6ª alla 16ª": "6ª Scrotone 0–2 / 7ª RS933 0–4 / 8ª ASKallonisi 1–1 / 9ª Real Qaeda 2–2 / 10ª Orlandinhos Cowboys 1–2 / 11ª Quavo Verona Reloaded 2–1 / 12ª Messi Male 3–2 / 13ª Baloo Team 1–2 / 14ª Red Devils 1–1 / 15ª Scrotone 0–4 / 16ª RS933 2–1"
+    },
+    "chiusura": "Due copie del verbale, una sola firma.",
+    "illustrazione": "vignette/09.jpg",
+    "pagina_jpg": "pagine/09.jpg",
+    "posizione": 8,
+    "gestione": "Filippo Spiga e Fabio Podda",
+    "partite": [
+      {
+        "giornata": 6,
+        "avversario": "Scrotone",
+        "gol_fatti": 0,
+        "gol_subiti": 2,
+        "esito": "S"
+      },
+      {
+        "giornata": 7,
+        "avversario": "RS933",
+        "gol_fatti": 0,
+        "gol_subiti": 4,
+        "esito": "S"
+      },
+      {
+        "giornata": 8,
+        "avversario": "ASKallonisi",
+        "gol_fatti": 1,
+        "gol_subiti": 1,
+        "esito": "P"
+      },
+      {
+        "giornata": 9,
+        "avversario": "Real Qaeda",
+        "gol_fatti": 2,
+        "gol_subiti": 2,
+        "esito": "P"
+      },
+      {
+        "giornata": 10,
+        "avversario": "Orlandinhos Cowboys",
+        "gol_fatti": 1,
+        "gol_subiti": 2,
+        "esito": "S"
+      },
+      {
+        "giornata": 11,
+        "avversario": "Quavo Verona Reloaded",
+        "gol_fatti": 2,
+        "gol_subiti": 1,
+        "esito": "V"
+      },
+      {
+        "giornata": 12,
+        "avversario": "Messi Male",
+        "gol_fatti": 3,
+        "gol_subiti": 2,
+        "esito": "V"
+      },
+      {
+        "giornata": 13,
+        "avversario": "Baloo Team",
+        "gol_fatti": 1,
+        "gol_subiti": 2,
+        "esito": "S"
+      },
+      {
+        "giornata": 14,
+        "avversario": "Red Devils",
+        "gol_fatti": 1,
+        "gol_subiti": 1,
+        "esito": "P"
+      },
+      {
+        "giornata": 15,
+        "avversario": "Scrotone",
+        "gol_fatti": 0,
+        "gol_subiti": 4,
+        "esito": "S"
+      },
+      {
+        "giornata": 16,
+        "avversario": "RS933",
+        "gol_fatti": 2,
+        "gol_subiti": 1,
+        "esito": "V"
+      }
+    ]
+  },
+  {
+    "pagina": 10,
+    "sezione": "ASKallonisi    /    Riky Sanna",
+    "titolo": "Il mestiere di fare a metà",
+    "sottotitolo": "Due vittorie agli estremi del repertorio, una per 1-0 e una per 5-4. In mezzo e intorno, cinque pareggi. Riky divide qualsiasi cosa.",
+    "articolo": [
+      "All’esordio bastano 70,5 per battere Riccardo. Poi Sanna comincia a fare a metà. Un punto a Troncia, uno a Michele. Dopo i quattro gol presi da Giuseppe, ne concede uno anche a Mattia e uno a Biagio. Di quei cinque fantapunti in più, Biagio chiede ancora il resto.",
+      "Alla dodicesima succede un casino. Osmajic prende 14, Frattesi 10, Cissé 9,5. Riky fa 92 e ha bisogno di tutti e cinque i gol per battere Cannas. Passa una settimana, ne fa altri tre e stavolta contro Quavo non bastano.",
+      "Dagli 80 contro Sarais e Davide scivola a 63,5 con Danone e a 59,5 nella rivincita con Riccardo. A rimetterlo in moto pensa Frattesi. Finisce 1-1 con Troncia, come all’andata. Il quinto pareggio è un record. Per una volta Sanna se lo tiene tutto."
+    ],
+    "dati": {
+      "Punti": "11",
+      "Vinte • Pari • Perse": "2  ·  5  ·  4",
+      "Gol fatti • Subiti": "17  ·  21",
+      "Fantapunti": "785,5",
+      "Prossima sfida": "F.C. Michele",
+      "Cammino dalla 6ª alla 16ª": "6ª RS933 1–0 / 7ª Messi Male 1–1 / 8ª F.C. Michele 1–1 / 9ª Red Devils 2–4 / 10ª Real Qaeda 1–1 / 11ª Baloo Team 2–2 / 12ª Orlandinhos Cowboys 5–4 / 13ª Quavo Verona Reloaded 3–4 / 14ª Scrotone 0–1 / 15ª RS933 0–2 / 16ª Messi Male 1–1"
+    },
+    "chiusura": "Una porta col chiavistello.",
+    "illustrazione": "vignette/10.jpg",
+    "pagina_jpg": "pagine/10.jpg",
+    "posizione": 9,
+    "gestione": "Riky Sanna",
+    "partite": [
+      {
+        "giornata": 6,
+        "avversario": "RS933",
+        "gol_fatti": 1,
+        "gol_subiti": 0,
+        "esito": "V"
+      },
+      {
+        "giornata": 7,
+        "avversario": "Messi Male",
+        "gol_fatti": 1,
+        "gol_subiti": 1,
+        "esito": "P"
+      },
+      {
+        "giornata": 8,
+        "avversario": "F.C. Michele",
+        "gol_fatti": 1,
+        "gol_subiti": 1,
+        "esito": "P"
+      },
+      {
+        "giornata": 9,
+        "avversario": "Red Devils",
+        "gol_fatti": 2,
+        "gol_subiti": 4,
+        "esito": "S"
+      },
+      {
+        "giornata": 10,
+        "avversario": "Real Qaeda",
+        "gol_fatti": 1,
+        "gol_subiti": 1,
+        "esito": "P"
+      },
+      {
+        "giornata": 11,
+        "avversario": "Baloo Team",
+        "gol_fatti": 2,
+        "gol_subiti": 2,
+        "esito": "P"
+      },
+      {
+        "giornata": 12,
+        "avversario": "Orlandinhos Cowboys",
+        "gol_fatti": 5,
+        "gol_subiti": 4,
+        "esito": "V"
+      },
+      {
+        "giornata": 13,
+        "avversario": "Quavo Verona Reloaded",
+        "gol_fatti": 3,
+        "gol_subiti": 4,
+        "esito": "S"
+      },
+      {
+        "giornata": 14,
+        "avversario": "Scrotone",
+        "gol_fatti": 0,
+        "gol_subiti": 1,
+        "esito": "S"
+      },
+      {
+        "giornata": 15,
+        "avversario": "RS933",
+        "gol_fatti": 0,
+        "gol_subiti": 2,
+        "esito": "S"
+      },
+      {
+        "giornata": 16,
+        "avversario": "Messi Male",
+        "gol_fatti": 1,
+        "gol_subiti": 1,
+        "esito": "P"
+      }
+    ]
+  },
+  {
+    "pagina": 11,
+    "sezione": "Orlandinhos Cowboys    /    Federico Cannas",
+    "titolo": "L’unico tavolo da evitare",
+    "sottotitolo": "Due volte sopra i 75 contro Riky e Biagio, sei gol segnati e zero punti. Per Natale Fede vorrebbe scegliere almeno un avversario.",
+    "articolo": [
+      "Tre sconfitte per cominciare. Poi Fede batte Riccardo e Michele con due 2-1 e strappa un punto al Real. Sette punti in tre domeniche. In quel momento, alla domanda «come sta andando?», si poteva ancora rispondere senza mandare un vocale di quattro minuti.",
+      "Poi fa 87,5 e trova Sanna a 92. Perde 5-4. Alla tredicesima ne fa 60 contro Troncia e perde di nuovo. A quel punto tanto vale divertirsi. Fede rifila quattro gol ai capolisti dei fantapunti, risalendo fino al settimo posto.",
+      "Giuseppe lo batte 1-0. Contro Biagio fa 77, abbastanza per quattro vittorie e quattro pari con gli altri otto. Il calendario gli ha prenotato l’unico tavolo dove si perde. Andrea assicura di lavorare nell’ombra. Fede, da ultimo, chiede se almeno si vede il menù."
+    ],
+    "dati": {
+      "Punti": "10",
+      "Vinte • Pari • Perse": "3  ·  1  ·  7",
+      "Gol fatti • Subiti": "19  ·  23",
+      "Fantapunti": "805,5",
+      "Prossima sfida": "Scrotone",
+      "Cammino dalla 6ª alla 16ª": "6ª Red Devils 1–2 / 7ª Baloo Team 1–2 / 8ª Scrotone 1–3 / 9ª RS933 2–1 / 10ª F.C. Michele 2–1 / 11ª Real Qaeda 2–2 / 12ª ASKallonisi 4–5 / 13ª Messi Male 0–2 / 14ª Quavo Verona Reloaded 4–0 / 15ª Red Devils 0–1 / 16ª Baloo Team 2–4"
+    },
+    "chiusura": "Un posto a tavola lontano da Biagio.",
+    "illustrazione": "vignette/11.jpg",
+    "pagina_jpg": "pagine/11.jpg",
+    "posizione": 10,
+    "gestione": "Federico Cannas",
+    "partite": [
+      {
+        "giornata": 6,
+        "avversario": "Red Devils",
+        "gol_fatti": 1,
+        "gol_subiti": 2,
+        "esito": "S"
+      },
+      {
+        "giornata": 7,
+        "avversario": "Baloo Team",
+        "gol_fatti": 1,
+        "gol_subiti": 2,
+        "esito": "S"
+      },
+      {
+        "giornata": 8,
+        "avversario": "Scrotone",
+        "gol_fatti": 1,
+        "gol_subiti": 3,
+        "esito": "S"
+      },
+      {
+        "giornata": 9,
+        "avversario": "RS933",
+        "gol_fatti": 2,
+        "gol_subiti": 1,
+        "esito": "V"
+      },
+      {
+        "giornata": 10,
+        "avversario": "F.C. Michele",
+        "gol_fatti": 2,
+        "gol_subiti": 1,
+        "esito": "V"
+      },
+      {
+        "giornata": 11,
+        "avversario": "Real Qaeda",
+        "gol_fatti": 2,
+        "gol_subiti": 2,
+        "esito": "P"
+      },
+      {
+        "giornata": 12,
+        "avversario": "ASKallonisi",
+        "gol_fatti": 4,
+        "gol_subiti": 5,
+        "esito": "S"
+      },
+      {
+        "giornata": 13,
+        "avversario": "Messi Male",
+        "gol_fatti": 0,
+        "gol_subiti": 2,
+        "esito": "S"
+      },
+      {
+        "giornata": 14,
+        "avversario": "Quavo Verona Reloaded",
+        "gol_fatti": 4,
+        "gol_subiti": 0,
+        "esito": "V"
+      },
+      {
+        "giornata": 15,
+        "avversario": "Red Devils",
+        "gol_fatti": 0,
+        "gol_subiti": 1,
+        "esito": "S"
+      },
+      {
+        "giornata": 16,
+        "avversario": "Baloo Team",
+        "gol_fatti": 2,
+        "gol_subiti": 4,
+        "esito": "S"
+      }
+    ]
+  },
+  {
+    "pagina": 12,
+    "sezione": "Il confronto",
+    "titolo": "Due primi a tavola",
+    "sottotitolo": "Ventisei gol per parte. Mattia da un lato, Sarais e Davide Podda dall’altro. Fra loro dodici punti di distanza e un’annosa questione di precedenze.",
+    "articolo": [
+      "Alla decima il Real è primo con 11 punti. Quavo è nono con 6. Sarais fa presente che a fantapunti comanda la sua squadra. È vero. Con Davide ha già messo insieme 404 punti contro i 381,5 di Mattia. Alla dodicesima si incontrano. Finalmente la questione si risolve.",
+      "Vince il Real, 3-2. Quavo scende all’ultimo posto e rimane primo per fantapunti. La questione si è aggravata. Alla quattordicesima Mattia si porta a un solo fantapunto dalla coppia. Ancora mezza domenica buona e si rischia di andare tutti d’accordo.",
+      "Per fortuna Sarais e Davide fanno 82,5 contro Troncia e 75 contro Giuseppe. Il vantaggio torna a 19,5. Per il cenone abbiamo trovato la soluzione. Mattia a capotavola, i due di Quavo all’altro capo. Da entrambi i lati si vede benissimo chi sta dietro."
+    ],
+    "dati": [
+      "Real  /  Quavo",
+      "25   /   13 punti",
+      "26   /   26 gol fatti",
+      "16   /   27 subiti",
+      "1º   /   6º in lega",
+      "2º   /   1º ai fantapunti"
+    ],
+    "chiusura": "A Quavo servirebbe un difensore anche quando giocano gli altri.",
+    "illustrazione": "vignette/12.jpg",
+    "pagina_jpg": "pagine/12.jpg"
+  },
+  {
+    "pagina": 13,
+    "sezione": "Cronaca politica",
+    "titolo": "Fabio, devi vendere!",
+    "sottotitolo": "Filippo Spiga porta in piazza i tifosi dell’FC Michele contro il suo stesso socio. Podda risponde con l’unica cifra che la rivoluzione aveva omesso dal programma.",
+    "articolo": [
+      "Alle 9.45 Filippo scrive «Ma avete visto cos’è successo stamattina?». Un minuto dopo pubblica il fotomontaggio della contestazione sotto casa di Fabio. Ci tiene a spiegare al gruppo che i tifosi vogliono le dimissioni di Podda. Da come ne parla, sembra arrivato lì per caso. Poi attacca il coro.",
+      "Alle 10.42 Fabio deposita agli atti «Detto da quello che ha speso 100 per kolo muani». Alle 10.43 Spiga replica «Mica sono io quello coi tifosi sotto casa.» Podda chiude la seduta con «Certo tu non conti un cazzo».",
+      "La redazione ha ricostruito la dottrina Spiga. Se le cose vanno male è colpa della presidenza. Se la presidenza è composta da due persone basta scendere in strada, mettersi in mezzo alla folla e indicare quello rimasto sul balcone."
+    ],
+    "dati": [
+      "09.45   /   L’annuncio",
+      "09.46   /   La protesta",
+      "10.06   /   «Stai male Fili»",
+      "10.42   /   Il dossier",
+      "10.43   /   La replica",
+      "10.43   /   Fine seduta"
+    ],
+    "chiusura": "La mozione di sfiducia finisce uno a uno. Come si cambia il presidente?",
+    "illustrazione": "vignette/13.jpg",
+    "pagina_jpg": "pagine/13.jpg"
+  },
+  {
+    "pagina": 14,
+    "sezione": "Cronaca paranormale",
+    "titolo": "Sei gol prima del caffè",
+    "sottotitolo": "Riccardo Schirru ha sognato una tripletta di Raimondo e una di Lautaro. Il difficile è stato convincere la lega a omologare una partita giocata a occhi chiusi.",
+    "articolo": [
+      "Tre di Raimondo, tre di Lautaro. La parte più bella del sogno di Riccardo è che li ha tutti e due in rosa. Neanche quella piccola angoscia di controllare chi ha comprato il giocatore che sta segnando. Per una volta può esultare a ogni gol.",
+      "Poi arriva la domenica vera. Raimondo fa 9,5, Lautaro 7,5. Punteggi che a qualsiasi altro presidente avrebbero fatto piacere. Per Riccardo è come aprire la busta della tredicesima e trovarci i soldi della benzina.",
+      "L’RS933 perde 2-1 contro due che stanno litigando per decidere chi debba andarsene. Alla ripresa c’è Mattia. Per la prima volta nella storia del fantacalcio il dubbio della vigilia riguarda il presidente. Lo svegliamo per consegnare la formazione o vediamo come finisce?"
+    ],
+    "dati": [
+      "Raimondo   /   3 gol",
+      "Lautaro   /   3 gol",
+      "Al risveglio",
+      "Raimondo   /   9,5",
+      "Lautaro   /   7,5",
+      "RS933   /   0 punti"
+    ],
+    "chiusura": "RS933 – Real Qaeda 6–0. Fischio d’inizio appena Riccardo prende sonno.",
+    "illustrazione": "vignette/14.jpg",
+    "pagina_jpg": "pagine/14.jpg"
+  },
+  {
+    "pagina": 15,
+    "sezione": "Dalla nostra redazione",
+    "titolo": "Un uomo nell’ombra",
+    "sottotitolo": "Alle 9.26 arriva il messaggio che chiude tre puntate di ricerche. Andrea Gasparello è vivo. La classifica, nel frattempo, ha preso una brutta piega.",
+    "articolo": [
+      "«vorrei comunicare alla redazione che sono vivo e che lavoro nell’ombra per la crescita del club». Abbiamo riletto il messaggio due volte. La prima per il sollievo. La seconda perché nel frattempo Fede ci aveva fatto vedere la classifica.",
+      "Settimi dopo il 4-0 a Quavo. Noni dopo l’1-0 preso da Giuseppe. Decimi dopo i quattro gol di Biagio. Dal punto di vista strettamente numerico, Andrea ha ragione. Siamo passati da sette a dieci.",
+      "Fede intanto ha una richiesta modesta. Dopo aver perso con 87,5 e poi con 77 gli basterebbe sapere, con un paio di giorni d’anticipo, contro chi gioca quello che farà più punti di tutti. Andrea, se riesci a scoprirlo, fai uno squillo. Anche anonimo."
+    ],
+    "dati": [
+      "14ª   /   7º posto",
+      "84 punti   •   4–0",
+      "15ª   /   9º posto",
+      "64 punti   •   0–1",
+      "16ª   /   10º posto",
+      "77 punti   •   2–4"
+    ],
+    "chiusura": "Ricerche sospese. Per il momento teniamo acceso il faro dello stadio.",
+    "illustrazione": "vignette/15.jpg",
+    "pagina_jpg": "pagine/15.jpg"
+  },
+  {
+    "pagina": 16,
+    "sezione": "Ultima pagina",
+    "titolo": "Dodici giorni di pace",
+    "sottotitolo": "Alla ripresa Riccardo affronta la capolista. Intanto la redazione ha preparato i segnaposto per il pranzo di Natale. Leggete bene prima di sedervi.",
+    "articolo": [
+      "Mattia e Danone ai due estremi del tavolo. Per separare i loro piatti è sufficiente mezzo centimetro, ma Danone ha chiesto espressamente che lo misuri un altro. Giuseppe, Biagio e Troncia sulla panca. L’ultimo che arriva deve stare con una chiappa fuori.",
+      "A Sanna il coltello per dividere il panettone. A Sarais la calcolatrice, a Davide Podda il compito di spiegare perché la fetta più grande è la loro. Riccardo dorme sul divano e ogni tanto alza un braccio. Per cortesia lasciatelo fare, siamo già sul 3-0.",
+      "In fondo abbiamo apparecchiato per Fede e lasciato un posto al buio per Andrea. Restano Fabio e Filippo. Avevamo preparato due sedie vicine. Quando siamo tornati dalla cucina, su una c’era Filippo. Sull’altra un cartello con scritto VENDESI. Prezzo trattabile, a partire da cento crediti."
+    ],
+    "dati": [
+      "Sanna – F.C. Michele",
+      "RS933 – Real Qaeda",
+      "Scrotone – Cowboys",
+      "Baloo – Quavo",
+      "Red Devils – Messi Male",
+      "Buon Natale!"
+    ],
+    "chiusura": "Il giornale che nessuno finanzia, tutti criticano e Andrea legge nell’ombra.",
+    "illustrazione": "vignette/16.jpg",
+    "pagina_jpg": "pagine/16.jpg"
+  }
+]

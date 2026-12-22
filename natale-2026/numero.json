@@ -1,0 +1,29 @@
+{
+  "titolo": "Speciale Natale",
+  "anno": "2026",
+  "data": "2026-12-22",
+  "stagione": "Serie A 2026/27",
+  "giornata": "Dopo la 16ª giornata",
+  "incontri": "11 incontri di lega",
+  "giornata_successiva": "17ª",
+  "striscia": ["Dodici giorni senza partite", "16 pagine", "Prezzo 100 crediti, come Kolo Muani"],
+  "pdf": "Fantabebeto-Natale-2026.pdf",
+  "pagine": {
+    "1":  {"slug": "", "pannello": "In questo numero", "occhiello": "La stagione fin qui", "chiusura": "Prima della 17ª", "alt": "Babbo Natale arbitro fischia ed estrae il cartellino rosso davanti a una coppa piena di palloni, mentre i tifosi protestano."},
+    "2":  {"slug": "real-qaeda", "chiusura": "Sotto l’albero", "alt": "Caricatura di Mattia con la corona in testa e la vestaglia verde, davanti a un dolce di Natale."},
+    "3":  {"slug": "red-devils", "chiusura": "Sotto l’albero", "alt": "Caricatura di Giuseppe con gli occhiali da sci, seduto in seggiovia con un pallone in braccio."},
+    "4":  {"slug": "scrotone", "chiusura": "Sotto l’albero", "alt": "Caricatura di Danone col cappello da pescatore mentre controlla un panettone sulla bilancia."},
+    "5":  {"slug": "baloo-team", "chiusura": "Sotto l’albero", "alt": "Caricatura di Biagio che ride con le braccia piene di palloni infiocchettati, accanto a un orsetto col cappello di Natale."},
+    "6":  {"slug": "messi-male", "chiusura": "Sotto l’albero", "alt": "Una panchina da stadio vuota sotto la neve, con un regalo sul sedile al centro."},
+    "7":  {"slug": "quavo-verona-reloaded", "chiusura": "Sotto l’albero", "alt": "Caricatura di Sarais e Davide Podda che reggono una coppa avvolta in uno scontrino lunghissimo."},
+    "8":  {"slug": "rs933", "chiusura": "Sotto l’albero", "alt": "Riccardo dorme sotto una coperta a righe davanti al camino e sogna sei palloni."},
+    "9":  {"slug": "fc-michele", "chiusura": "Sotto l’albero", "alt": "Caricatura di Filippo Spiga che sega una delle due poltrone presidenziali."},
+    "10": {"slug": "askallonisi", "chiusura": "Sotto l’albero", "alt": "Caricatura di Riky con una corona di foglie in testa mentre salta un ostacolo nella neve."},
+    "11": {"slug": "orlandinhos-cowboys", "chiusura": "Sotto l’albero", "alt": "Caricatura di Federico che cavalca una renna meccanica da rodeo."},
+    "12": {"slug": "due-primi-a-tavola", "pannello": "Real / Quavo", "occhiello": "La corsa ai fantapunti", "chiusura": "La difesa decide il conto", "alt": "Due coppe diverse ai lati di una tavola di Natale, con un panettone in mezzo."},
+    "13": {"slug": "fabio-devi-vendere", "pannello": "La diarchia", "occhiello": "Il verbale della chat", "chiusura": "Ricostruzione satirica", "alt": "Caricatura di Filippo Spiga che urla nel megafono tra bandiere e striscioni rossi, sotto un balcone."},
+    "14": {"slug": "sei-gol-prima-del-caffe", "pannello": "RS933 di notte", "occhiello": "Il referto del sonno", "chiusura": "Il pronostico per la 17ª", "alt": "Una sveglia gigante da cui escono calciatori che tirano palloni verso la finestra, nella notte."},
+    "15": {"slug": "un-uomo-nell-ombra", "pannello": "Orlandinhos", "occhiello": "La parola al club", "chiusura": "Il verdetto della redazione", "alt": "Una sagoma in ombra seduta alla scrivania accanto a una lavagna tattica."},
+    "16": {"slug": "dodici-giorni-di-pace", "pannello": "La 17ª giornata", "occhiello": "Il tavolo dei bambini", "chiusura": "Buone feste dalla redazione", "alt": "Un calcio balilla con i Babbi Natale contro gli elfi."}
+  }
+}
