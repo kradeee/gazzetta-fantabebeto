@@ -2,26 +2,10 @@
   {
     "giornata": 6,
     "titolo": "Il processo ai perdenti",
-    "apertura": "Alla prima udienza Krstović porta quindici punti. Riccardo ne raccoglie cinquantanove con tutta la squadra. La redazione ha già abbastanza materiale per rinviare le ferie.",
+    "apertura": "La FANTABEBETO apre ufficialmente il suo tribunale. Cinque partite, cinque sconfitte e una quantità preoccupante di presidenti che evidentemente hanno sopravvalutato le proprie capacità.",
     "immagine": "img/02.webp",
     "nota": "",
     "partite": [
-      {
-        "squadre": [
-          "Real Qaeda",
-          "Baloo Team"
-        ],
-        "gol": [
-          3,
-          1
-        ],
-        "fp": [
-          79,
-          70
-        ],
-        "titolo": "L’asta è finita, Biagio può aprire gli occhi",
-        "testo": "La frase più pericolosa del fantacalcio è «vediamo almeno come va la prima». Biagio l’ha vista. Il Real di Mattia gli fa tre gol, chiude a 79 e ringrazia Krstović, che da solo porta a casa 15 fantapunti. Baloo arriva a 70. Quanto basta per segnare il gol della bandiera, che a ottobre si può ancora sventolare con un certo entusiasmo."
-      },
       {
         "squadre": [
           "RS933",
@@ -35,8 +19,8 @@
           59,
           70.5
         ],
-        "titolo": "Riky, puoi anche smettere",
-        "testo": "A Sanna basta arrivare a 66. Ne fa 70,5 per scrupolo. Riccardo si ferma a 59 e inaugura una tradizione particolarmente odiosa per chi deve scrivere il pezzo del lunedì. La partita è già finita e ci sono ancora undici pagelle da leggere per capire come cazzo ci sia riuscito."
+        "titolo": "RIKY SCHIRRU, L’UNICA COSA CHE SAI ABBASSARE È LA BOLLETTA.",
+        "testo": "59 punti.\nRiky Schirru si presenta alla prima udienza con una prestazione che sarebbe offensivo definire calcistica.\nDall’altra parte Riky Sanna vince con 70,5 punti, permettendosi addirittura di lasciare Osmajić da 11,5 in panchina. La sua fortuna continua a essere un problema irrisolto della competizione.\nSchirru, nel frattempo, farebbe meglio a concentrarsi sulle offerte luce e gas, settore nel quale sembra quantomeno dimostrare maggiore intraprendenza.\nA giudicare dai risultati, l’unico risparmio ottenuto finora è quello sui bonus."
       },
       {
         "squadre": [
@@ -51,8 +35,24 @@
           63.5,
           77
         ],
-        "titolo": "Una porta, due responsabili",
-        "testo": "Danone debutta con 77 e due gol. Dall’altra parte Filippo Spiga e Fabio Podda mettono insieme 63,5. Il vantaggio della copresidenza si vede subito. Al rientro negli spogliatoi ciascuno dei due può chiedere all’altro chi ha fatto la formazione."
+        "titolo": "FILIPPO, LASCIA STARE LA FORMAZIONE. LO DICIAMO PER FABIO.",
+        "testo": "Filippo e Fabio perdono 2–0 contro Danone. Sessantatré punti e mezzo, con Pinamonti da 10 lasciato comodamente in panchina.\nUna gestione che pone interrogativi seri sulle capacità decisionali di Filippo.\nFabio, presidente della lega, si trova nella posizione paradossale di dover garantire il corretto svolgimento di una competizione nella quale il proprio socio sembra impegnato a sabotarlo.\nDanone, nel frattempo, segue tutto dal Belgio e continua a vincere. Gli bastano una connessione internet e la consueta dose di culo.\nFabio meriterebbe un socio migliore. Filippo forse un gioco più semplice."
+      },
+      {
+        "squadre": [
+          "Real Qaeda",
+          "Baloo Team"
+        ],
+        "gol": [
+          3,
+          1
+        ],
+        "fp": [
+          79,
+          70
+        ],
+        "titolo": "BIAGIO, PENSA ALLA GRIGLIA. AL FANTACALCIO CI PENSIAMO NOI.",
+        "testo": "Real Qaeda travolge il Baloo Team per 3–1: 79 punti contro 70.\nKrstović e Rabiot fanno la differenza, mentre Biagio e Lorenzo dimostrano che una gestione condivisa non garantisce necessariamente decisioni migliori.\nLorenzo risulta perennemente impegnato all’MD, mentre Biagio sembra dedicare molte più energie all’organizzazione della prossima arrostita che alla propria formazione.\nForse sarebbe il caso di invertire le priorità. O forse no: almeno quando Biagio organizza una cena, qualcuno torna a casa soddisfatto.\nLa redazione sottolinea la prova convincente dell’outsider Mattia e respinge preventivamente qualsiasi accusa di favoritismo."
       },
       {
         "squadre": [
@@ -67,8 +67,8 @@
           71.5,
           73.5
         ],
-        "titolo": "La prima mezza bestemmia di Fede",
-        "testo": "I Cowboys arrivano a 71,5. Per il secondo gol manca mezzo punto. Giuseppe ne fa 73,5 e lascia Fede a ripercorrere mentalmente ogni ammonizione della domenica. Gli suggeriamo di prendere appunti. Fra qualche mese questo mezzo voto potrebbe tornargli utile in tribunale."
+        "titolo": "CANNAS PERDE. GASPI NON PERVENUTO.",
+        "testo": "I Cowboys perdono 71,5 a 73,5 contro Giuseppe.\nDue punti di differenza, sufficienti per consegnare la vittoria ai Red Devils.\nCannas avrà sicuramente qualcosa da recriminare, ma il vero interrogativo riguarda il suo compagno di società.\nGaspi continua a figurare ufficialmente nella dirigenza, senza che alla redazione sia chiaro quale contributo fornisca alla gestione della squadra.\nCannas almeno può essere ritenuto responsabile della sconfitta. Gaspi, prima di essere processato, andrebbe individuato."
       },
       {
         "squadre": [
@@ -83,12 +83,12 @@
           71.5,
           76.5
         ],
-        "titolo": "Il volume di Davide",
-        "testo": "Anche Quavo si ferma a 71,5. Sarais e Davide Podda hanno pagato per un’intera stagione e si ritrovano già a discutere di decimali. Troncia, con 76,5, incassa tre punti. Per sapere come l’ha presa Davide basta aprire la finestra."
+        "titolo": "PODDA, URLARE NON FA AUMENTARE I FANTAPUNTI.",
+        "testo": "Podda e Sarais perdono contro Messi Male: 71,5 a 76,5.\nPodda, noto per comunicare esclusivamente a volumi incompatibili con una normale conversazione, potrà anche protestare quanto vuole.\nIl risultato rimane quello.\nSarais segue la squadra dal Belgio, una distanza che probabilmente non è comunque sufficiente per evitare di sentire Podda quando si lamenta.\nFilippo e Massi ringraziano e incassano tre punti.\nAl Quavo Verona consigliamo di abbassare il volume e alzare il rendimento."
       }
     ],
-    "rubrica": "Il verdetto",
-    "chiusura": "Cinque vincitori e cinque sconfitti. Nessun pareggio. Alla prima riunione di lega metà dei presenti chiederà di rivedere il regolamento. L’altra metà dirà che era chiarissimo.",
+    "rubrica": "Verdetto della redazione",
+    "chiusura": "La prima udienza si conclude con cinque sconfitti.\nFilippo ha fatto perdere anche Fabio, Gaspi resta un’incognita, Podda può continuare a urlare quanto vuole e Biagio farebbe bene a prenotare il macellaio.\nLa FANTABEBETO è appena iniziata. Le possibilità di peggiorare sono ancora enormi.",
     "alt": "Un giudice punta il dito contro Riccardo davanti alla prova dei 59 fantapunti."
   },
   {

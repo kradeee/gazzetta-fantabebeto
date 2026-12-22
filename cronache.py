@@ -19,6 +19,10 @@ def virgola(x):
     return str(x).replace(".", ",")
 
 
+def capoversi(t):
+    return "".join(f"<p>{e(r)}</p>" for r in t.split("\n") if r.strip())
+
+
 def immagine(d, speciale):
     """(webp grande, webp piccola, jpg per le anteprime, testo alternativo), dalla radice."""
     g = d["giornata"]
@@ -72,7 +76,7 @@ def genera(numeri):
                 + (f'<small>{virgola(m["fp"][i])}</small>' if m["fp"] else "") + f'<b>{m["gol"][i]}</b></p>'
                 for i, t in enumerate(sq))
             partite += (f'<section class="partita"><div class="tabellino">{righe}</div>'
-                        f'<div><h2>{e(m["titolo"])}</h2><p>{e(m["testo"])}</p></div></section>')
+                        f'<div><h2>{e(m["titolo"])}</h2>{capoversi(m["testo"])}</div></section>')
         # A fine periodo vale l'ordine ufficiale delle schede, prima quello alfabetico
         ultima = max(x["giornata"] for x in schede.squadre[0]["partite"])
         uff = {p["nome"]: p["posizione"] for p in schede.squadre} if g == ultima else {}
@@ -82,11 +86,11 @@ def genera(numeri):
         nota = f'<p class="nota">{e(d["nota"])}</p>' if d["nota"] else ""
         corpo = f"""<header>{testa}<p class="testata piccola"><a href="../../">{b.NOME}</a></p></header>
 <main id="contenuto" class="rosso">
-<p class="sopra"><span class="acc">{g}ª giornata</span><span>{g - 5}º turno di lega</span></p>
+<p class="sopra"><span class="acc">{g}ª giornata</span><span>Numero {g - 5}</span></p>
 <h1>{e(d["titolo"])}</h1><p class="sommario">{e(d["apertura"])}</p>
 <img class="vignetta apre" src="../../{img[0]}" width="748" height="492" alt="{e(img[3])}" fetchpriority="high">
 {nota}{partite}
-<div class="fine"><aside class="chiusura"><h2>Fuori campo</h2><p>{e(d["rubrica"])}</p><div>{e(d["chiusura"])}</div></aside>
+<div class="fine"><aside class="chiusura"><h2>Fuori campo</h2><p class="titoletto">{e(d["rubrica"])}</p><div>{capoversi(d["chiusura"])}</div></aside>
 <section><h2 class="occhiello">La classifica dopo la {g}ª</h2><table><tbody>{righe}</tbody></table>{nota_cl}</section></div>
 <p class="azioni"><button type="button" data-condividi hidden>Condividi nel gruppo</button></p>
 </main>{piede}"""
