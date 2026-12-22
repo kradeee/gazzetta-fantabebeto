@@ -1,0 +1,988 @@
+[
+  {
+    "giornata": 6,
+    "titolo": "Il processo ai perdenti",
+    "apertura": "Alla prima udienza Krstović porta quindici punti. Riccardo ne raccoglie cinquantanove con tutta la squadra. La redazione ha già abbastanza materiale per rinviare le ferie.",
+    "immagine": "img/02.webp",
+    "nota": "",
+    "partite": [
+      {
+        "squadre": [
+          "Real Qaeda",
+          "Baloo Team"
+        ],
+        "gol": [
+          3,
+          1
+        ],
+        "fp": [
+          79,
+          70
+        ],
+        "titolo": "L’asta è finita, Biagio può aprire gli occhi",
+        "testo": "La frase più pericolosa del fantacalcio è «vediamo almeno come va la prima». Biagio l’ha vista. Il Real di Mattia gli fa tre gol, chiude a 79 e ringrazia Krstović, che da solo porta a casa 15 fantapunti. Baloo arriva a 70. Quanto basta per segnare il gol della bandiera, che a ottobre si può ancora sventolare con un certo entusiasmo."
+      },
+      {
+        "squadre": [
+          "RS933",
+          "ASKallonisi"
+        ],
+        "gol": [
+          0,
+          1
+        ],
+        "fp": [
+          59,
+          70.5
+        ],
+        "titolo": "Riky, puoi anche smettere",
+        "testo": "A Sanna basta arrivare a 66. Ne fa 70,5 per scrupolo. Riccardo si ferma a 59 e inaugura una tradizione particolarmente odiosa per chi deve scrivere il pezzo del lunedì. La partita è già finita e ci sono ancora undici pagelle da leggere per capire come cazzo ci sia riuscito."
+      },
+      {
+        "squadre": [
+          "F.C. Michele",
+          "Scrotone"
+        ],
+        "gol": [
+          0,
+          2
+        ],
+        "fp": [
+          63.5,
+          77
+        ],
+        "titolo": "Una porta, due responsabili",
+        "testo": "Danone debutta con 77 e due gol. Dall’altra parte Filippo Spiga e Fabio Podda mettono insieme 63,5. Il vantaggio della copresidenza si vede subito. Al rientro negli spogliatoi ciascuno dei due può chiedere all’altro chi ha fatto la formazione."
+      },
+      {
+        "squadre": [
+          "Orlandinhos Cowboys",
+          "Red Devils"
+        ],
+        "gol": [
+          1,
+          2
+        ],
+        "fp": [
+          71.5,
+          73.5
+        ],
+        "titolo": "La prima mezza bestemmia di Fede",
+        "testo": "I Cowboys arrivano a 71,5. Per il secondo gol manca mezzo punto. Giuseppe ne fa 73,5 e lascia Fede a ripercorrere mentalmente ogni ammonizione della domenica. Gli suggeriamo di prendere appunti. Fra qualche mese questo mezzo voto potrebbe tornargli utile in tribunale."
+      },
+      {
+        "squadre": [
+          "Quavo Verona Reloaded",
+          "Messi Male"
+        ],
+        "gol": [
+          1,
+          2
+        ],
+        "fp": [
+          71.5,
+          76.5
+        ],
+        "titolo": "Il volume di Davide",
+        "testo": "Anche Quavo si ferma a 71,5. Sarais e Davide Podda hanno pagato per un’intera stagione e si ritrovano già a discutere di decimali. Troncia, con 76,5, incassa tre punti. Per sapere come l’ha presa Davide basta aprire la finestra."
+      }
+    ],
+    "rubrica": "Il verdetto",
+    "chiusura": "Cinque vincitori e cinque sconfitti. Nessun pareggio. Alla prima riunione di lega metà dei presenti chiederà di rivedere il regolamento. L’altra metà dirà che era chiarissimo."
+  },
+  {
+    "giornata": 7,
+    "titolo": "Quattro a zero. Chi glielo dice a Fabio?",
+    "apertura": "Riccardo recupera in una domenica tutti i gol che gli erano mancati all’esordio. L’FC Michele ha già due presidenti, sei reti al passivo e nessuno che si faccia avanti per battere il calcio d’inizio.",
+    "immagine": "img/09.webp",
+    "nota": "Risultati ricostruiti dalla classifica. Fantapunteggi individuali delle squadre non verificabili.",
+    "partite": [
+      {
+        "squadre": [
+          "RS933",
+          "F.C. Michele"
+        ],
+        "gol": [
+          4,
+          0
+        ],
+        "fp": null,
+        "titolo": "L’imputato diventa pubblico ministero",
+        "testo": "Una settimana fa processavamo Riccardo per i suoi 59 fantapunti. Oggi, per correttezza, gli abbiamo lasciato le chiavi dell’aula. Ha chiamato Filippo Spiga e Fabio Podda, ha letto quattro capi d’accusa e li ha mandati a casa senza concedergli neppure il gol della bandiera."
+      },
+      {
+        "squadre": [
+          "Real Qaeda",
+          "Scrotone"
+        ],
+        "gol": [
+          3,
+          2
+        ],
+        "fp": null,
+        "titolo": "Danone chiama dal Belgio",
+        "testo": "Il Real replica i tre gol dell’esordio. Danone, che segue la lega dal Belgio, ne restituisce due. È una partita che si presta benissimo a essere spiegata il lunedì ai colleghi stranieri. Prima però bisogna tradurre Scrotone. Abbiamo deciso di lasciar perdere."
+      },
+      {
+        "squadre": [
+          "Quavo Verona Reloaded",
+          "Red Devils"
+        ],
+        "gol": [
+          4,
+          2
+        ],
+        "fp": null,
+        "titolo": "A Quavo è arrivato l’audio",
+        "testo": "Sarais è in Belgio anche lui. Davide Podda, con il consueto tono di voce, potrebbe comunicargli i quattro gol senza sostenere costi di roaming. Giuseppe ne segna due, gli stessi che erano bastati per battere Cannas. Stavolta servono giusto a rendere più lunga la lettura del risultato."
+      },
+      {
+        "squadre": [
+          "Baloo Team",
+          "Orlandinhos Cowboys"
+        ],
+        "gol": [
+          2,
+          1
+        ],
+        "fp": null,
+        "titolo": "Una pratica per due",
+        "testo": "Biagio si prende il primo successo. I Cowboys perdono di nuovo 2-1 e Fede può inoltrare il messaggio della settimana scorsa cambiando soltanto il destinatario. Per Andrea, in Veneto, comincia il difficile lavoro di seguire il club a distanza. Per ora la distanza sembra la parte riuscita meglio."
+      },
+      {
+        "squadre": [
+          "Messi Male",
+          "ASKallonisi"
+        ],
+        "gol": [
+          1,
+          1
+        ],
+        "fp": null,
+        "titolo": "Il primo armistizio",
+        "testo": "Troncia e Riky si dividono due gol e un punto ciascuno. Sono i primi della lega ad accettare un compromesso. In classifica arrivano a quattro, dietro al Real che ne ha sei. È l’unica trattativa della giornata conclusa senza bisogno di un avvocato."
+      }
+    ],
+    "rubrica": "Dagli spalti",
+    "chiusura": "Al prossimo turno fate sapere a Fabio che può stare tranquillo. Per subire altri quattro gol dovranno prima riportare il pallone a centrocampo."
+  },
+  {
+    "giornata": 8,
+    "titolo": "Biagio serve il poker. Fabio ordina una pizza",
+    "apertura": "Baloo ne rifila quattro a Quavo. Fuori dal campo basta una proposta per la cena da Biagio per far saltare quel poco di concordia che il fantacalcio aveva risparmiato.",
+    "immagine": "img/05.webp",
+    "nota": "",
+    "partite": [
+      {
+        "squadre": [
+          "Quavo Verona Reloaded",
+          "Baloo Team"
+        ],
+        "gol": [
+          2,
+          4
+        ],
+        "fp": [
+          76,
+          87
+        ],
+        "titolo": "Quattro anche per voi",
+        "testo": "Dopo i quattro gol rifilati a Giuseppe, Sarais e Davide Podda si siedono a tavola convinti di avere ancora il turno di battuta. Biagio arriva con 87 fantapunti e ne serve quattro a loro. A quota 76 Quavo ne segna due. Il conto lo dividono in due, il fegato ce lo mette soprattutto Davide."
+      },
+      {
+        "squadre": [
+          "Real Qaeda",
+          "RS933"
+        ],
+        "gol": [
+          3,
+          1
+        ],
+        "fp": [
+          79,
+          70
+        ],
+        "titolo": "Il terzo giro lo offre Riccardo",
+        "testo": "Il Real ha affrontato Biagio, Danone e Riccardo. Ha fatto tre gol a tutti. Schirru stavolta si presenta con 70 fantapunti, Mattia con 79. Dopo il 4-0 su Michele, Riccardo scopre che la domenica seguente i gol avanzati non si possono mettere in freezer."
+      },
+      {
+        "squadre": [
+          "Messi Male",
+          "Red Devils"
+        ],
+        "gol": [
+          1,
+          0
+        ],
+        "fp": [
+          66.5,
+          63.5
+        ],
+        "titolo": "Il risparmio di Troncia",
+        "testo": "Messi Male batte Giuseppe con 66,5. Mezzo punto sopra il minimo per segnare. I Red Devils si fermano a 63,5. Filippo ha già fatto sette punti in tre turni e a giudicare dal margine che si è concesso stavolta ha intenzione di farseli durare parecchio."
+      },
+      {
+        "squadre": [
+          "Orlandinhos Cowboys",
+          "Scrotone"
+        ],
+        "gol": [
+          1,
+          3
+        ],
+        "fp": [
+          68.5,
+          79.5
+        ],
+        "titolo": "Fede cambia risultato",
+        "testo": "Dopo due sconfitte per 2-1, finalmente ai Cowboys capita qualcosa di diverso. Danone vince 3-1. Fede, fermo a 68,5 contro 79,5, si ripromette di essere molto più preciso la prossima volta che esprime un desiderio."
+      },
+      {
+        "squadre": [
+          "F.C. Michele",
+          "ASKallonisi"
+        ],
+        "gol": [
+          1,
+          1
+        ],
+        "fp": [
+          71.5,
+          70
+        ],
+        "titolo": "È nato il primo gol",
+        "testo": "Filippo Spiga e Fabio Podda, dopo due domeniche di travaglio, annunciano il lieto evento. La creatura pesa 71,5 fantapunti e frutta il primo punto contro Riky, che a 70 pareggia per la seconda volta di fila."
+      }
+    ],
+    "rubrica": "La cena da Biagio",
+    "chiusura": "Biagio organizza la grigliata. Fabio propone una pizza al volo per evitare di cucinare. La proposta ha l’effetto di far ricomparire Bulloi, che alle grigliate da Biagio partecipa eccome. Il suo contributo al dibattito gastronomico è una parola sola. «Muori»."
+  },
+  {
+    "giornata": 9,
+    "titolo": "Cinque a Danone, uno e mezzo ai capitani",
+    "apertura": "Quavo fa 93. Due presidenti della lega, separatamente e pensando entrambi di avere avuto un’ottima idea, affidano la fascia al portiere. Finiscono per dividersi tre fantapunti.",
+    "immagine": "img/04.webp",
+    "nota": "",
+    "partite": [
+      {
+        "squadre": [
+          "Scrotone",
+          "Quavo Verona Reloaded"
+        ],
+        "gol": [
+          1,
+          5
+        ],
+        "fp": [
+          70,
+          93
+        ],
+        "titolo": "La fascia del lutto",
+        "testo": "Maignan capitano prende 1,5. Thorstvedt si fa espellere. A Danone rimane comunque una squadra da 70 punti, abbastanza per fare un gol e, in qualche altra partita, perfino per giocarsela. Il problema è che Sarais e Davide Podda oggi hanno occupato tutte e cinque le fasce orarie per le visite ai parenti. Finisce 5-1."
+      },
+      {
+        "squadre": [
+          "Baloo Team",
+          "Messi Male"
+        ],
+        "gol": [
+          0,
+          3
+        ],
+        "fp": [
+          62,
+          79.5
+        ],
+        "titolo": "A Biagio va pure peggio",
+        "testo": "Falcone capitano, 1,5 anche lui. Dalla panchina Bijlow guarda la scena con un 6,5. Biagio chiude a 62, Messi Male a 79,5. Per risparmiare una serata di conti al presidente del Baloo, li abbiamo fatti noi. Cambiando solo i due voti arrivava a 67. Poteva bestemmiare per un 3-1."
+      },
+      {
+        "squadre": [
+          "ASKallonisi",
+          "Red Devils"
+        ],
+        "gol": [
+          2,
+          4
+        ],
+        "fp": [
+          75,
+          86.5
+        ],
+        "titolo": "Giuseppe consegna a domicilio",
+        "testo": "Riky fa 75, segna due gol e apre la formazione avversaria. Noslin 14, Nico Paz 11,5. A quel punto tanto vale scorrere fino in fondo. Red Devils chiude a 86,5, gliene fa quattro e si porta a casa la seconda vittoria."
+      },
+      {
+        "squadre": [
+          "RS933",
+          "Orlandinhos Cowboys"
+        ],
+        "gol": [
+          1,
+          2
+        ],
+        "fp": [
+          67,
+          76.5
+        ],
+        "titolo": "La telefonata più attesa",
+        "testo": "Dopo tre sconfitte i Cowboys vincono. Il 2-1, stavolta, è girato dalla parte giusta. A Riccardo non bastano i 10 di Raimondo. Fede arriva a 76,5 con Floriani Mussolini, Maldini e Baturina. Qualcuno avvisi Andrea prima che legga il risultato e pensi sia il solito."
+      },
+      {
+        "squadre": [
+          "F.C. Michele",
+          "Real Qaeda"
+        ],
+        "gol": [
+          2,
+          2
+        ],
+        "fp": [
+          77.5,
+          72.5
+        ],
+        "titolo": "Il primo neo del Real",
+        "testo": "Michele ferma Mattia sul 2-2. Filippo e Fabio fanno 77,5 contro 72,5. Dopo aver passato due domeniche senza segnare, riescono a farne due alla capolista e ad arrabbiarsi perché non ne hanno fatti tre. Si chiama crescita."
+      }
+    ],
+    "rubrica": "Avviso ai naviganti",
+    "chiusura": "Da questa domenica, prima di dare la fascia al portiere, consultate il medico o uno dei due presidenti che ci hanno già provato."
+  },
+  {
+    "giornata": 10,
+    "titolo": "Fede scopre il tasto «ripeti»",
+    "apertura": "Due vittorie in sette giorni per i Cowboys, sempre 2-1. A Quavo sette gol in due turni fruttano la metà dei punti di Cannas. Si apre ufficialmente il dibattito su quale classifica convenga guardare.",
+    "immagine": "img/11.webp",
+    "nota": "",
+    "partite": [
+      {
+        "squadre": [
+          "Orlandinhos Cowboys",
+          "F.C. Michele"
+        ],
+        "gol": [
+          2,
+          1
+        ],
+        "fp": [
+          75,
+          71.5
+        ],
+        "titolo": "Orlandinhos ci ha preso gusto",
+        "testo": "Fede ha perso le prime tre. Adesso ne vince due di fila. Contro l’FC Michele fa 75, Filippo e Fabio si fermano a 71,5. Fa un certo effetto vedere i Cowboys festeggiare il mezzo voto che manca agli altri, dopo averci lasciato la pelle all’esordio."
+      },
+      {
+        "squadre": [
+          "Quavo Verona Reloaded",
+          "RS933"
+        ],
+        "gol": [
+          2,
+          3
+        ],
+        "fp": [
+          77.5,
+          83.5
+        ],
+        "titolo": "Il lunedì di Sarais",
+        "testo": "Cinque a Danone, due a Riccardo. A fine giornata Quavo guarda il totale e scopre di aver fatto 404 fantapunti in cinque turni. La pagina che non si trova è quella della vittoria di oggi. RS933 fa 83,5 contro 77,5 e si prende il 3-2. Sarais e Davide Podda restano a sei punti, come Fede."
+      },
+      {
+        "squadre": [
+          "Messi Male",
+          "Scrotone"
+        ],
+        "gol": [
+          1,
+          2
+        ],
+        "fp": [
+          69.5,
+          74
+        ],
+        "titolo": "Doveva essere una formalità",
+        "testo": "Troncia affronta quello che ha appena preso cinque schiaffi. Sarebbe l’occasione per prendersi la vetta. Danone risponde con 74, batte Messi Male 2-1 e si mette a un punto da lui. Se a Scrotone serviva una scusa per rivedere il 5-1, eccola. È lì che ha smesso di fidarsi dei pronostici."
+      },
+      {
+        "squadre": [
+          "Red Devils",
+          "Baloo Team"
+        ],
+        "gol": [
+          2,
+          2
+        ],
+        "fp": [
+          75.5,
+          72.5
+        ],
+        "titolo": "Il progresso di Falcone",
+        "testo": "Da 1,5 a 3,5. Continuando così, prima o poi Falcone farà una partita da sei. Intanto Biagio pareggia 2-2 a quota 72,5 contro i 75,5 di Giuseppe. In classifica salgono entrambi a sette. Anche lì non c’è verso di separarsi."
+      },
+      {
+        "squadre": [
+          "Real Qaeda",
+          "ASKallonisi"
+        ],
+        "gol": [
+          1,
+          1
+        ],
+        "fp": [
+          68,
+          69
+        ],
+        "titolo": "Mattia resta davanti",
+        "testo": "Real a 68, Riky a 69. Carnesecchi aggiunge un 2,5 al 4 di sette giorni fa. Mattia chiude il turno a undici punti, uno sopra Troncia. Riky conquista il terzo pareggio. A furia di dividere la posta sta diventando il cassiere della lega."
+      }
+    ],
+    "rubrica": "Segreto istruttorio",
+    "chiusura": "È arrivata in redazione una richiesta di chiarimenti sulla vecchia lega. Il fascicolo esiste. Per adesso lo teniamo chiuso. Chi ha già iniziato a scrivere «comunque non era andata così» può cancellare il messaggio."
+  },
+  {
+    "giornata": 11,
+    "titolo": "Michele batte i campioni",
+    "apertura": "Sarais ha puntualizzato che Quavo è primo per fantapunti. È tutto vero. Abbiamo appena scoperto che l’ultima della stessa classifica è perfettamente in grado di batterlo.",
+    "immagine": "img/07.webp",
+    "nota": "",
+    "partite": [
+      {
+        "squadre": [
+          "F.C. Michele",
+          "Quavo Verona Reloaded"
+        ],
+        "gol": [
+          2,
+          1
+        ],
+        "fp": [
+          72.5,
+          67
+        ],
+        "titolo": "Il certificato di Sarais",
+        "testo": "La redazione riconosce a Sarais e Davide Podda il primato assoluto con 471 fantapunti. Firma, timbro e marca da bollo. Sul retro, per motivi di spazio, abbiamo stampato il risultato contro i due che ne hanno 419,5. F.C. Michele 2, Quavo 1. Filippo e Fabio vincono per la prima volta. A chi chiedeva quando sarebbe successo, la risposta è appena avete iniziato a vantarvi."
+      },
+      {
+        "squadre": [
+          "ASKallonisi",
+          "Baloo Team"
+        ],
+        "gol": [
+          2,
+          2
+        ],
+        "fp": [
+          72.5,
+          77.5
+        ],
+        "titolo": "Biagio ha le sue ragioni",
+        "testo": "Prima di prendere per il culo chi guarda i fantapunti, sentite Biagio. Ne fa 77,5, più di chiunque altro in giornata. Riky ne fa 72,5 e incassa lo stesso punto. Sanna è al quarto pareggio in sei partite. Per dividere una cosa in parti uguali gli basta che l’altro ne porti cinque in più."
+      },
+      {
+        "squadre": [
+          "RS933",
+          "Messi Male"
+        ],
+        "gol": [
+          0,
+          1
+        ],
+        "fp": [
+          65.5,
+          68.5
+        ],
+        "titolo": "Qui la matematica piace",
+        "testo": "Riccardo si ferma a 65,5. Gli manca mezzo punto per il primo gol. Troncia, che già contro Giuseppe aveva vinto con 66,5, stavolta esagera e ne fa 68,5. Tre punti e sorpasso al Real. Biagio, se sei arrivato a leggere fin qui, scusa."
+      },
+      {
+        "squadre": [
+          "Scrotone",
+          "Red Devils"
+        ],
+        "gol": [
+          1,
+          2
+        ],
+        "fp": [
+          67,
+          73.5
+        ],
+        "titolo": "Il sorpasso di Giuseppe",
+        "testo": "Danone si era appena rimesso in piedi battendo Messi Male. I Red Devils lo rimandano a sedere con 73,5 contro 67. Giuseppe entra sul podio a dieci punti. Scrotone resta a nove. Dopo aver impedito a Troncia di prendersi il primo posto una settimana fa, Danone lo ritrova in testa con quattro punti di vantaggio."
+      },
+      {
+        "squadre": [
+          "Real Qaeda",
+          "Orlandinhos Cowboys"
+        ],
+        "gol": [
+          2,
+          2
+        ],
+        "fp": [
+          73,
+          73
+        ],
+        "titolo": "La capolista cambia indirizzo",
+        "testo": "Real e Cowboys fanno entrambi 73. Mattia pareggia per la terza volta di fila e si ritrova secondo a dodici. Cannas, partito con tre sconfitte, nelle ultime tre ha fatto sette punti. Sarebbe il momento giusto per comunicare ad Andrea che il campionato è cominciato."
+      }
+    ],
+    "rubrica": "Rettifica",
+    "chiusura": "In merito alla domanda «chi è primo?», da questa settimana si prega di specificare se la domanda è rivolta a Troncia o a Sarais."
+  },
+  {
+    "giornata": 12,
+    "titolo": "Fede fa 87,5. Condoglianze",
+    "apertura": "Cannas avrebbe battuto otto squadre su nove. La nona è quella a cui ha appena chiesto sul gruppo «quanto fai?». Riky, per una volta, ha la decenza di rispondere con un numero solo.",
+    "immagine": "img/10.webp",
+    "nota": "",
+    "partite": [
+      {
+        "squadre": [
+          "Orlandinhos Cowboys",
+          "ASKallonisi"
+        ],
+        "gol": [
+          4,
+          5
+        ],
+        "fp": [
+          87.5,
+          92
+        ],
+        "titolo": "Novantadue",
+        "testo": "Varela fa 14, Woltemade 11,5. A Fede manca mezzo punto per il quinto gol e già questo, a voler essere stronzi, basterebbe. Poi apre ASKallonisi. Osmajic 14, Frattesi 10, Cissé 9,5. Riky, che fino a ieri aveva pareggiato quattro volte in sei partite, sceglie proprio oggi per scoprire che si può anche vincere. Nove gol in due. A Cannas ne bastava uno in più per salvare il lunedì."
+      },
+      {
+        "squadre": [
+          "Baloo Team",
+          "Scrotone"
+        ],
+        "gol": [
+          2,
+          3
+        ],
+        "fp": [
+          77,
+          80.5
+        ],
+        "titolo": "Danone ha comprato un condominio",
+        "testo": "Biagio ha Pulisic e Rodrigo Mora. Danone ha Malen. Al primo gol sono pari, al secondo Biagio comincia a preoccuparsi, al terzo spegne la televisione. Il quarto glielo diciamo noi. Malen chiude a 21,5. Baloo ha fatto 154,5 fantapunti in due giornate e ci ha ricavato un punto. A Biagio conviene tenere lo scontrino."
+      },
+      {
+        "squadre": [
+          "Messi Male",
+          "F.C. Michele"
+        ],
+        "gol": [
+          2,
+          3
+        ],
+        "fp": [
+          72,
+          82.5
+        ],
+        "titolo": "La doppia firma",
+        "testo": "Francesco Pio Esposito segna una tripletta e porta 17,5. Con McTominay e Kolo Muani, Michele arriva a 82,5. A Troncia resta il 13,5 di De Ketelaere e il ricordo di com’era bello stare in testa. Filippo Spiga e Fabio hanno vinto due partite di fila. Per la prima volta rivendicano entrambi la formazione."
+      },
+      {
+        "squadre": [
+          "Red Devils",
+          "RS933"
+        ],
+        "gol": [
+          3,
+          1
+        ],
+        "fp": [
+          81.5,
+          68
+        ],
+        "titolo": "Giuseppe si allarga",
+        "testo": "Noslin porta 14, Koopmeiners 10. I Red Devils vincono con 81,5 e raggiungono Troncia a tredici punti. Riccardo, fermo a 68, è autorizzato a incazzarsi. Ha appena visto segnare nove gol su un campo e gliene sarebbe bastato qualcuno in prestito."
+      },
+      {
+        "squadre": [
+          "Quavo Verona Reloaded",
+          "Real Qaeda"
+        ],
+        "gol": [
+          2,
+          3
+        ],
+        "fp": [
+          73.5,
+          78
+        ],
+        "titolo": "Gira il telefono, Sarais",
+        "testo": "Rabiot, Taylor e Ramos riportano Mattia in testa a quota quindici. Quavo è primo con 544,5 fantapunti e ultimo insieme a Riccardo con sei punti in classifica. Sarais e Davide Podda possono finalmente mandare lo stesso screenshot a tutta la lega. Basta che si mettano d’accordo su quale estremità tagliare."
+      }
+    ],
+    "rubrica": "Posta del cuore",
+    "chiusura": "Caro Fede, abbiamo rifatto i conti. È tutto giusto. Anche noi speravamo di poterti dare una notizia migliore."
+  },
+  {
+    "giornata": 13,
+    "titolo": "Bobček batte tre uomini da solo",
+    "apertura": "Giuseppe schiera Berardi, Højlund e Noslin. Mattia manda Bobček. Per ristabilire la parità numerica la redazione propone di contare un centravanti per ogni pallone che si porta a casa.",
+    "immagine": "img/03.webp",
+    "nota": "",
+    "partite": [
+      {
+        "squadre": [
+          "Red Devils",
+          "Real Qaeda"
+        ],
+        "gol": [
+          2,
+          4
+        ],
+        "fp": [
+          73,
+          85.5
+        ],
+        "titolo": "Tre per cinque e mezzo",
+        "testo": "Berardi 5,5. Højlund 5,5. Noslin, reduce dal 14 contro Riccardo, ci tiene a far gruppo e prende 5,5 pure lui. Totale 16,5. Bobček fa tripletta e prende 18. Giuseppe è sotto di un punto e mezzo già nel tre contro uno. Poi arrivano Rabiot e Krstović con 10 a testa. Nico Paz prova a rimediare con 11,5, ma i Red Devils si ritrovano a cinque punti dal Real."
+      },
+      {
+        "squadre": [
+          "Messi Male",
+          "Orlandinhos Cowboys"
+        ],
+        "gol": [
+          2,
+          0
+        ],
+        "fp": [
+          72,
+          60
+        ],
+        "titolo": "La serenità di arrivare a sessanta",
+        "testo": "Fede è passato da 87,5 a 60. Il bello è che in classifica non si nota nessuna differenza. Vicario capitano gli consegna un 2,5. Troncia fa 72 tondi e torna secondo da solo. A Cannas suggeriamo di evitare la replica della settimana scorsa. Anche lì perde."
+      },
+      {
+        "squadre": [
+          "Quavo Verona Reloaded",
+          "ASKallonisi"
+        ],
+        "gol": [
+          4,
+          3
+        ],
+        "fp": [
+          86.5,
+          80
+        ],
+        "titolo": "La vendetta del calendario",
+        "testo": "Riky mette insieme 80 con Soulé a 14 e Sučić a 10. Si gode il punteggio per il tempo necessario a ricordarsi cosa ha fatto a Fede sette giorni fa. Quavo risponde con Douvikas a 14, Isaksen a 10, Zalewski a 9,5 e tre punti di modificatore. Stavolta Sarais può pubblicare anche il risultato."
+      },
+      {
+        "squadre": [
+          "Scrotone",
+          "RS933"
+        ],
+        "gol": [
+          2,
+          3
+        ],
+        "fp": [
+          73.5,
+          80
+        ],
+        "titolo": "Citofonare Castro",
+        "testo": "Danone trova altri 11,5 da Malen e pensa di aver sistemato l’attacco. Riccardo ha Lautaro a 10, ma la fregatura arriva quando si apre la porta della panchina. Entra Castro con 9,5. Altri tre punti di modificatore e Scrotone deve spiegare in Belgio perché uno che era seduto gli ha rovinato la domenica."
+      },
+      {
+        "squadre": [
+          "Baloo Team",
+          "F.C. Michele"
+        ],
+        "gol": [
+          2,
+          1
+        ],
+        "fp": [
+          72,
+          68.5
+        ],
+        "titolo": "Biagio ha capito tutto",
+        "testo": "Con 77,5 pareggiava. Con 77 perdeva. Scende a 72 e vince. Thuram porta 13,5, Kolo Muani si fa cacciare e lascia a Michele un 3. Biagio, per prudenza, ha già chiesto come si fa a togliere mezzo voto a tutti per la prossima."
+      }
+    ],
+    "rubrica": "Certificato della redazione",
+    "chiusura": "Ci scusiamo per il ritardo. Il 19 novembre, in coincidenza con l’uscita di GTA VI, l’intera redazione è stata colpita da un improvviso mal di stomaco. Il medico ha prescritto riposo assoluto. Alla visita di controllo ci ha trovati tutti a Vice City."
+  },
+  {
+    "giornata": 14,
+    "titolo": "Andrea, se ci sei batti un colpo",
+    "apertura": "Fede ne batte quattro da solo. Il Real vince lo scontro diretto e scappa a più cinque. A Quavo rimane un punto di vantaggio nell’unico campionato in cui è ancora primo.",
+    "immagine": "img/15.webp",
+    "nota": "",
+    "partite": [
+      {
+        "squadre": [
+          "Orlandinhos Cowboys",
+          "Quavo Verona Reloaded"
+        ],
+        "gol": [
+          4,
+          0
+        ],
+        "fp": [
+          84,
+          62.5
+        ],
+        "titolo": "Chi l’ha visto?",
+        "testo": "Cannas passa da 60 a 84. Quavo da 86,5 a 62,5. I due si incrociano per le scale e Fede, per sicurezza, gliene fa quattro. Varela porta 10,5 e Woltemade 10. Il 9 di Kessié resta seduto nella panchina di Quavo. Dalla dirigenza dei Cowboys ancora nessuna notizia di Andrea. Fede ha fatto tutto da solo, compresa la parte in cui ci si congratula con Fede."
+      },
+      {
+        "squadre": [
+          "Real Qaeda",
+          "Messi Male"
+        ],
+        "gol": [
+          2,
+          1
+        ],
+        "fp": [
+          74.5,
+          67
+        ],
+        "titolo": "Mattia, scusa se disturbo",
+        "testo": "Bobček, dopo la tripletta a Giuseppe, trova il suo nome fra le riserve. Per quanto possa sembrare una presa per il culo, dalla stessa panchina arriva il 12 di El Shaarawy. Krstović aggiunge 10. Troncia risponde con Alajbegović, ma chiude a 67 e il distacco dal Real passa da due a cinque. Giuseppe chiede da quanto tempo esistesse l’opzione di lasciare fuori Bobček."
+      },
+      {
+        "squadre": [
+          "ASKallonisi",
+          "Scrotone"
+        ],
+        "gol": [
+          0,
+          1
+        ],
+        "fp": [
+          63.5,
+          71.5
+        ],
+        "titolo": "Il turno di riposo di Malen",
+        "testo": "Malen fa 2. A Danone basterebbe meno di quello che gli danno Ghedjemis e Geubbels, rispettivamente 10,5 e 10. Riky si ferma a 63,5. Due settimane dopo averne fatti cinque in una botta sola, Sanna sarebbe disposto a ricomprarne uno usato."
+      },
+      {
+        "squadre": [
+          "RS933",
+          "Baloo Team"
+        ],
+        "gol": [
+          2,
+          3
+        ],
+        "fp": [
+          73.5,
+          78
+        ],
+        "titolo": "Si sono messi d’accordo",
+        "testo": "Skorupski e Falcone prendono entrambi 11,5. Esaurito il rarissimo momento in cui due fantallenatori sono contenti del proprio portiere, Biagio tira fuori Pellegrino a 14 e Thuram a 9,5. Riccardo ha Casadei a 10 e il privilegio di assistere alla rinascita di Baloo da molto vicino."
+      },
+      {
+        "squadre": [
+          "F.C. Michele",
+          "Red Devils"
+        ],
+        "gol": [
+          1,
+          1
+        ],
+        "fp": [
+          67,
+          67.5
+        ],
+        "titolo": "Il salvagente di Esposito",
+        "testo": "Provedel e McTominay fanno 2 a testa. Esposito porta 14 e tiene a galla Michele a 67. Giuseppe, con Zaccagni a 10, si ferma mezzo punto più in là. Per trovare due che dopo novanta minuti hanno ancora così tanto da rinfacciarsi basta entrare nel consiglio d’amministrazione di Michele."
+      }
+    ],
+    "rubrica": "Il bollettino di Sarais",
+    "chiusura": "Quavo 693,5. Real 692,5. Per quel punto di vantaggio Davide Podda ha chiesto alla redazione di lasciare i decimali. Per i dodici di ritardo in classifica andava benissimo anche arrotondare."
+  },
+  {
+    "giornata": 15,
+    "titolo": "Danone si presenta con quattro gol",
+    "apertura": "Domenica c’è il Real. Scrotone prova il discorso davanti allo specchio e per le prove generali convoca Filippo Spiga e Fabio Podda. A fine serata i due chiedono almeno il rimborso del viaggio.",
+    "immagine": "img/06.webp",
+    "nota": "",
+    "partite": [
+      {
+        "squadre": [
+          "Scrotone",
+          "F.C. Michele"
+        ],
+        "gol": [
+          4,
+          0
+        ],
+        "fp": [
+          85,
+          62
+        ],
+        "titolo": "Un gol a testa, due a presidente",
+        "testo": "Ghedjemis fa 11,5. Thorstvedt, Malen e Simeone fanno 10 a testa. A Danone riesce perfino la distribuzione equa delle responsabilità, argomento delicatissimo nello spogliatoio avversario. Michele si ferma a 62 contro 85. Filippo e Fabio tornano a casa con due gol ciascuno e una domanda da mettere a verbale. Chi dei due ha avuto la brillante idea di presentarsi?"
+      },
+      {
+        "squadre": [
+          "Baloo Team",
+          "Real Qaeda"
+        ],
+        "gol": [
+          1,
+          1
+        ],
+        "fp": [
+          66.5,
+          66.5
+        ],
+        "titolo": "Una poltrona per due",
+        "testo": "Biagio e Mattia chiudono entrambi a 66,5. Barella e Pulisic da una parte, Ferguson e Krstović dall’altra. Stavolta Bobček è titolare. Prende 5,5, lo stesso voto di ciascuno dei tre attaccanti di Giuseppe il giorno della tripletta. Ci immaginiamo la richiesta di rettifica dei Red Devils. «Lo vedete che anche il nostro tridente vale tre Bobček?». Gliela concediamo per Natale."
+      },
+      {
+        "squadre": [
+          "Messi Male",
+          "Quavo Verona Reloaded"
+        ],
+        "gol": [
+          1,
+          3
+        ],
+        "fp": [
+          69,
+          82.5
+        ],
+        "titolo": "Il giorno dopo la sbornia",
+        "testo": "Dopo lo 0-4 con Fede, Quavo si ripresenta con Ramón a 10,5, Schmid a 10 e tre punti di modificatore. Adams fa 10 in panchina, così Sarais ha qualcosa di cui lamentarsi anche vincendo. Troncia, che quattro turni fa guardava tutti dall’alto, ora deve alzare la testa per vedere Danone."
+      },
+      {
+        "squadre": [
+          "ASKallonisi",
+          "RS933"
+        ],
+        "gol": [
+          0,
+          2
+        ],
+        "fp": [
+          59.5,
+          72.5
+        ],
+        "titolo": "Il derby dei Riccardo",
+        "testo": "All’esordio Sanna aveva battuto Schirru lasciandolo a 59. Al ritorno Riky ne fa 59,5. Riccardo gli restituisce la cortesia con Lautaro a 13,5 e un secondo gol per gli interessi. Per stabilire chi è cresciuto di più bisogna dare un valore a quel mezzo punto."
+      },
+      {
+        "squadre": [
+          "Red Devils",
+          "Orlandinhos Cowboys"
+        ],
+        "gol": [
+          1,
+          0
+        ],
+        "fp": [
+          68.5,
+          64
+        ],
+        "titolo": "Basta Noslin",
+        "testo": "Giuseppe incassa il 10 di Noslin e si ferma a 68,5. Fede, dopo i quattro gol a Quavo, chiude a 64. Cannas ha segnato otto gol nelle ultime quattro giornate. Poteva toglierne tre a Quavo e darne due a Giuseppe. Provate a spiegargli che non funziona così."
+      }
+    ],
+    "rubrica": "L’appuntamento",
+    "chiusura": "Real 22, Scrotone 18. Se Danone vince si porta a un punto. Se perde va a sette. Se pareggia dobbiamo trovare un altro modo per aprire il giornale."
+  },
+  {
+    "giornata": 16,
+    "titolo": "Il Natale l’ha deciso il modificatore",
+    "apertura": "Prima di applicare il modificatore, Real e Scrotone sono a 71,5 pari. Un punto dopo, Mattia ha sette punti di vantaggio. Danone ha dodici giorni per decidere se rispondere agli auguri.",
+    "immagine": "img/13.webp",
+    "nota": "",
+    "partite": [
+      {
+        "squadre": [
+          "Real Qaeda",
+          "Scrotone"
+        ],
+        "gol": [
+          2,
+          1
+        ],
+        "fp": [
+          72.5,
+          71.5
+        ],
+        "titolo": "Quel mezzo voto rimasto sulla porta",
+        "testo": "Conceição e Krstović portano 10 a testa al Real. Thorstvedt ne porta altrettanti a Danone. A quota 71,5 le due squadre sono ferme sull’1-1. Poi il modificatore della difesa di Mattia aggiunge un punto. Il Real attraversa la soglia del secondo gol, Scrotone rimane a mezzo voto dalla porta. Danone si era presentato per ridurre il distacco a uno. Dovrà usare due mani per far vedere quant’è adesso."
+      },
+      {
+        "squadre": [
+          "Orlandinhos Cowboys",
+          "Baloo Team"
+        ],
+        "gol": [
+          2,
+          4
+        ],
+        "fp": [
+          77,
+          84
+        ],
+        "titolo": "È vivo",
+        "testo": "Fede fa 77, secondo punteggio della giornata. Contro quattro squadre avrebbe vinto, con altre quattro avrebbe pareggiato. Gli capita Biagio, che con Barella a 14 arriva a 84. Stavolta, però, dai Cowboys arriva il comunicato che stavamo aspettando. Andrea Gasparello scrive «vorrei comunicare alla redazione che sono vivo e che lavoro nell’ombra per la crescita del club». Andrea, per la prossima lavoraci un po’ sul calendario."
+      },
+      {
+        "squadre": [
+          "Quavo Verona Reloaded",
+          "Red Devils"
+        ],
+        "gol": [
+          2,
+          2
+        ],
+        "fp": [
+          75,
+          72.5
+        ],
+        "titolo": "Il regalo di Giuseppe",
+        "testo": "Quavo fa 75, i Red Devils 72,5. Un punto ciascuno. Giuseppe raggiunge Danone e si ritrova anche Biagio a quota diciotto. Sarais e Davide Podda arrivano a Natale con 851 fantapunti, più di tutti. Abbiamo deciso di pubblicare la notizia senza battute. Sotto c’è la classifica."
+      },
+      {
+        "squadre": [
+          "Messi Male",
+          "ASKallonisi"
+        ],
+        "gol": [
+          1,
+          1
+        ],
+        "fp": [
+          68.5,
+          67.5
+        ],
+        "titolo": "La panchina ha il vetro doppio",
+        "testo": "A Riky arrivano gli 11,5 di Frattesi e il 3 di Svilar. I 10 di Sebastiano Esposito li vede benissimo, ma restano dall’altra parte del vetro. Troncia chiude a 68,5, Sanna a 67,5. Riky scarta il quinto pareggio. Ne aveva già quattro uguali."
+      },
+      {
+        "squadre": [
+          "F.C. Michele",
+          "RS933"
+        ],
+        "gol": [
+          2,
+          1
+        ],
+        "fp": [
+          74,
+          70
+        ],
+        "titolo": "Sei gol e una sveglia",
+        "testo": "Richi Schirru ha sognato una tripletta di Raimondo e una di Lautaro. La mattina trova 9,5 e 7,5. Peggio ancora, scopre che a vincere è Michele. In undici turni è la prima volta che qualcuno perde una partita dopo aver segnato sei gol durante la notte."
+      }
+    ],
+    "rubrica": "Il golpe di Natale",
+    "chiusura": "Filippo Spiga mette in scena la protesta dei tifosi contro Fabio Podda, suo socio nell’oligarchia a due dell’FC Michele. Fabio replica «Detto da quello che ha speso 100 per kolo muani». Filippo si smarca. «Mica sono io quello coi tifosi sotto casa.» Fabio chiude il consiglio. «Certo tu non conti un cazzo». La mozione per destituire il presidente finisce uno a uno. Almeno in campo hanno vinto."
+  }
+]

@@ -14,7 +14,13 @@ Sito statico, senza dipendenze esterne. Ogni cartella con un `numero.json` è un
 2. Lancia `python3 redazione.py`. Rigenera le pagine dei numeri (`build.py`) e la homepage. Per creare le immagini leggere serve Pillow (`pip install pillow`).
 3. Fai commit e push. GitHub Pages pubblica dal ramo `main`, cartella principale.
 
-Per correggere un testo modifica `contenuti.json` e rilancia `redazione.py`. I file `index.html` sono generati e le modifiche fatte a mano si perdono.
+## Cronache delle giornate
+
+Stanno in `cronache/cronache.json`, una voce per giornata, e finiscono in `cronache/06/`, `cronache/07/`… Una vignetta dedicata va in `cronache/vignette/NN.jpg`, altrimenti si usa quella dello speciale indicata nel JSON.
+
+## Correzioni
+
+Per correggere un testo modifica `contenuti.json` (o `cronache.json`) e rilancia `redazione.py`. I file `index.html` sono generati e le modifiche fatte a mano si perdono.
 
 Le pagine chiedono ai motori di ricerca di non indicizzarle (`noindex`).
 

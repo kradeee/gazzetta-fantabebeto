@@ -54,3 +54,5 @@
 .portale .switch button{min-height:44px}
 .portale article div>a{display:inline-block;padding:8px 0;text-decoration:underline;text-underline-offset:3px}
 .portale .scores div:last-child{border:0}
+.portale .cronaca{display:block;padding:2px 0 14px;border-bottom:1px solid #1a1a183b}
+@media(max-width:720px){.portale nav{display:flex;flex-wrap:wrap;justify-content:center}.portale nav a{padding:9px 11px}.portale .cronaca h3{font-size:26px}}

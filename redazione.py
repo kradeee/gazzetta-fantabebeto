@@ -1,5 +1,6 @@
 """Eseguire al posto di build.py per rigenerare anche il portale."""
 import build as b
+import cronache
 from html import escape as esc
 
 def front(issues):
@@ -27,6 +28,7 @@ def front(issues):
             games=rounds.setdefault(m['giornata'],{})
             games.setdefault(pair,(t["nome"],m["avversario"],m['gol_fatti'],m['gol_subiti']))
     fixtures=options=''
+    racconti={d['giornata']:d for d in cronache.leggi()}
     current=max(rounds)
     for r in sorted(rounds,reverse=True):
         options+=f'<option value="{r}">{r}ª giornata</option>'
@@ -34,11 +36,13 @@ def front(issues):
         for a,z,x,y in rounds[r].values():
             fixtures+=f'<div><a href="{link(n.per_nome[a])}">{esc(a)}</a><strong>{x}–{y}</strong><a href="{link(n.per_nome[z])}">{esc(z)}</a></div>'
         fixtures+='</div>'
+        if r in racconti:
+            fixtures+=f'<a class="cronaca" data-g="{r}" href="cronache/{r:02}/" {"" if r==current else "hidden"}><small>La cronaca della {r}ª</small><h3>{esc(racconti[r]["titolo"])}&nbsp;→</h3></a>'
     archive=''.join(f'<article><img src="{v.id}/img/01-s.webp" loading="lazy" alt=""><div><small>{esc(v.nome)}</small><h3><a href="{v.id}/">{esc(v.pag[0]["titolo"])}</a></h3><a href="{v.id}/tavole/">Sfoglia</a>　<a href="{v.id}/{esc(v.info["pdf"])}" download>Scarica PDF</a></div></article>' for v in issues)
     subtitle=esc(info['giornata'])
     html=f"""<header class="mast"><div class="top"><span>{esc(info['stagione'])}　/　{subtitle}</span><a href="{n.id}/{esc(info['pdf'])}" download>↓ Scarica il numero</a></div>
     <a class="logo" href="./">La Gazzetta del Fantabebeto</a>
-    <nav aria-label="Sezioni"><a href="#contenuto">Prima pagina</a><a href="#squadre">Squadre</a><a href="#classifica">Classifica</a><a href="#risultati">Risultati</a><a href="#curiosita">Curiosità</a><a href="#edicola">Edicola</a></nav></header>
+    <nav aria-label="Sezioni"><a href="#contenuto">Prima pagina</a><a href="#squadre">Squadre</a><a href="#classifica">Classifica</a><a href="#risultati">Risultati</a>{"<a href=cronache/>Cronache</a>" if racconti else ""}<a href="#curiosita">Curiosità</a><a href="#edicola">Edicola</a></nav></header>
     <main id="contenuto"><div class="opening"><a class="lead" href="{link(cover)}">{img(cover,False)}
     <small>{esc(n.nome)}　 /　 {len(n.pag)} pagine</small><h1>{esc(cover['titolo'])}</h1>
     <p>{esc(cover['sottotitolo'])}</p><b>Leggi il numero →</b></a>
@@ -55,4 +59,5 @@ def front(issues):
 if __name__=='__main__':
     b.main()
     issues=sorted((b.Numero(f.parent) for f in b.ROOT.glob('*/numero.json')),key=lambda n:n.info['data'],reverse=True)
+    cronache.genera(issues)
     b.scrivi(b.ROOT/'index.html',front(issues))
