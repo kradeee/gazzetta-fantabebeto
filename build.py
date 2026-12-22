@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Genera il sito della Gazzetta del Fantabebeto.
+"""Genera le pagine dei singoli numeri della Gazzetta del Fantabebeto.
 
 Ogni cartella che contiene un numero.json è un numero del giornale.
-Uso: python3 build.py   (serve Pillow solo per creare le immagini leggere)
+Di solito si lancia redazione.py, che chiama questo e poi scrive la homepage.
+Serve Pillow solo per creare le immagini leggere.
 """
 import json, re
 from html import escape as e
@@ -189,7 +190,7 @@ def piede(N, base):
             f'<a href="{base}{e(N.info["pdf"])}" download>Scarica il PDF ({mb:.0f} MB)</a></p></footer>')
 
 
-def copertina(N, base, su, percorso, archivio=""):
+def copertina(N, base, su, percorso):
     p = N.pag[0]
     altre = [q for q in N.pag[1:] if not q["sq"]]
     corpo = f"""<header>{testata_num(N)}
@@ -203,7 +204,7 @@ def copertina(N, base, su, percorso, archivio=""):
 {classifiche(N, base)}
 <section id="squadre"><h2 class="titolo-sez">Le dieci squadre</h2><ol class="indice">{"".join(riga_indice(N, q, base) for q in N.squadre)}</ol></section>
 <section id="fuori-campo"><h2 class="titolo-sez">Fuori campo</h2><ol class="indice">{"".join(riga_indice(N, q, base) for q in altre)}</ol></section>
-{archivio}</main>{piede(N, base)}"""
+</main>{piede(N, base)}"""
     return pagina(f'{p["titolo"]} | {NOME}', p["sottotitolo"], corpo, su, percorso, f"{N.id}/vignette/01.jpg", classe="copertina")
 
 
@@ -262,13 +263,6 @@ def main():
         for k in range(1, len(N.pag)):
             scrivi(N.cart / N.pag[k]["x"]["slug"] / "index.html", articolo(N, k))
         scrivi(N.cart / "tavole/index.html", tavole(N))
-    archivio = ""
-    if len(numeri) > 1:
-        voci = "".join(f'<li class="rosso"><a href="{N.id}/"><img src="{N.id}/img/01-s.webp" width="320" height="210" alt="" loading="lazy">'
-                       f'<span class="t"><small>{e(N.nome)}</small><strong>{e(N.pag[0]["titolo"])}</strong></span></a></li>' for N in numeri[1:])
-        archivio = f'<section id="edicola"><h2 class="titolo-sez">I numeri precedenti</h2><ol class="indice">{voci}</ol></section>'
-    N = numeri[0]
-    scrivi(ROOT / "index.html", copertina(N, f"{N.id}/", "", "", archivio))
     print("Numeri generati:", ", ".join(N.id for N in numeri))
 
 
