@@ -152,7 +152,7 @@ figcaption{display:flex;justify-content:space-between;font:700 1.0625rem/1.2 var
 .fine{display:grid;gap:28px;border-top:1.5px solid;padding-top:24px;margin-top:14px}
 .fine .chiusura{align-self:start}.fine .chiusura div{margin-top:8px}
 @media(min-width:760px){
-.apre{height:auto;aspect-ratio:2;object-fit:cover;object-position:50% 25%}
+.apre{height:auto}
 .partita{display:grid;grid-template-columns:320px 1fr;gap:36px;align-items:start}.partita h2{margin-top:0;font-size:2rem}
 .fine{grid-template-columns:1.55fr 1fr;gap:44px}
 }

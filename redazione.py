@@ -39,6 +39,10 @@ def front(issues):
         if r in racconti:
             fixtures+=f'<a class="cronaca" data-g="{r}" href="cronache/{r:02}/" {"" if r==current else "hidden"}><small>La cronaca della {r}ª</small><h3>{esc(racconti[r]["titolo"])}&nbsp;→</h3></a>'
     archive=''.join(f'<article><img src="{v.id}/img/01-s.webp" loading="lazy" alt=""><div><small>{esc(v.nome)}</small><h3><a href="{v.id}/">{esc(v.pag[0]["titolo"])}</a></h3><a href="{v.id}/tavole/">Sfoglia</a>　<a href="{v.id}/{esc(v.info["pdf"])}" download>Scarica PDF</a></div></article>' for v in issues)
+    speciale=next(v for v in issues if v.id=='natale-2026')
+    for g in sorted(racconti,reverse=True):
+        d=racconti[g]
+        archive+=f'<article><img src="{cronache.immagine(d,speciale)[1]}" loading="lazy" alt=""><div><small>{g}ª giornata</small><h3><a href="cronache/{g:02}/">{esc(d["titolo"])}</a></h3></div></article>'
     subtitle=esc(info['giornata'])
     html=f"""<header class="mast"><div class="top"><span>{esc(info['stagione'])}　/　{subtitle}</span><a href="{n.id}/{esc(info['pdf'])}" download>↓ Scarica il numero</a></div>
     <a class="logo" href="./">La Gazzetta del Fantabebeto</a>
@@ -52,7 +56,7 @@ def front(issues):
     <section id="risultati"><h2>Risultati <select aria-label="Scegli giornata">{options}</select></h2>{fixtures}
     <p class="note">Il punteggio segue l’ordine delle squadre mostrato, indipendentemente dal campo. <span id="nota7" hidden>Risultati della 7ª ricostruiti dalla classifica dopo cinque incontri.</span></p></section>
     <section id="squadre"><h2>Le squadre <em>{esc(info['incontri'])}</em></h2><div class="clubs">{''.join(tile(p) for p in teams)}</div></section>
-    <section id="edicola"><h2>Edicola <em>Archivio dei numeri</em></h2>{archive}</section></main>
+    <section id="edicola"><h2>Edicola <em>Archivio dei numeri</em></h2><div class="numeri-edicola">{archive}</div></section></main>
     <footer>La Gazzetta del Fantabebeto · Satira fra fantallenatori <a href="#contenuto">Torna in alto ↑</a></footer>
     <script defer src="assets/portale.js"></script>"""
     return b.pagina(b.NOME,cover['sottotitolo'],html,'','',n.id+'/vignette/01.jpg',classe='portale').replace('</head>','<link rel="stylesheet" href="assets/portale.css"></head>')

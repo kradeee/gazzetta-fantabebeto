@@ -57,7 +57,7 @@ def genera(numeri):
 <ol class="indice cronache">{voci}</ol></main>{piede}"""
     barra = '<nav class="barra sola" aria-label="Pagine"><a class="idx" href="../">Torna alla prima pagina</a></nav>'
     b.scrivi(DIR / "index.html", b.pagina(f"Le cronache | {b.NOME}", descr, corpo, "../", "cronache/",
-                                          immagine(dati[-1], speciale)[2], barra))
+                                          "cronache/vignette/copertina.jpg" if (DIR / "vignette/copertina.jpg").exists() else immagine(dati[-1], speciale)[2], barra))
 
     punti = {}
     for k, d in enumerate(dati):

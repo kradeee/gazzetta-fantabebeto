@@ -56,3 +56,11 @@
 .portale .scores div:last-child{border:0}
 .portale .cronaca{display:block;padding:2px 0 14px;border-bottom:1px solid #1a1a183b}
 @media(max-width:720px){.portale nav{display:flex;flex-wrap:wrap;justify-content:center}.portale nav a{padding:9px 11px}.portale .cronaca h3{font-size:26px}}
+.portale .numeri-edicola{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 28px}
+.portale .numeri-edicola article{margin:0;align-items:flex-start;position:relative}
+.portale .numeri-edicola article img{width:42%;max-width:150px}
+.portale .numeri-edicola h3{font-size:25px;margin:0}
+.portale .numeri-edicola h3 a::after{content:"";position:absolute;inset:0}
+.portale .numeri-edicola div>a{position:relative;z-index:1}
+@media(max-width:950px){.portale .numeri-edicola{grid-template-columns:1fr 1fr}}
+@media(max-width:720px){.portale .numeri-edicola{grid-template-columns:1fr;gap:16px}.portale .numeri-edicola h3{font-size:23px}}
